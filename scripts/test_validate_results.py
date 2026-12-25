@@ -4,6 +4,7 @@ import copy
 import datetime as dt
 import hashlib
 import json
+import re
 import shutil
 import sys
 import tempfile
@@ -55,14 +56,19 @@ class ValidateResultsTest(unittest.TestCase):
             dst.parent.mkdir(parents=True, exist_ok=True)
             (shutil.copytree if src.is_dir() else shutil.copy)(src, dst)
         self.data = json.loads((self.tmp / "data/instances.json").read_text(encoding="utf-8"))
+        for row in self.data["instances"]:
+            row["llm4rail"] = "pending"
+            for field in validate_results.RESULT_FIELDS:
+                row.pop(field, None)
         self.rows = {r["instance"]: r for r in self.data["instances"] if r["library"] == "PESPlib"}
         # Label the result states in the copy, as the site will before publishing a result.
         i18n = self.tmp / "assets/js/i18n.js"
         text = i18n.read_text(encoding="utf-8")
-        text = text.replace('llm4rail: { pending: "No published result" }',
-                            'llm4rail: { pending: "No published result", improved: "Improved", resolved: "Resolved" }')
-        text = text.replace('llm4rail: { pending: "尚无公开结果" }',
-                            'llm4rail: { pending: "尚无公开结果", improved: "已改进", resolved: "已解决" }')
+        text = re.sub(
+            r'llm4rail: \{ (pending: "[^"]*")[^}]*\}',
+            r'llm4rail: { \1, improved: "Improved", resolved: "Resolved" }',
+            text,
+        )
         i18n.write_text(text, encoding="utf-8")
 
     def tearDown(self):
@@ -83,7 +89,7 @@ class ValidateResultsTest(unittest.TestCase):
         self.assertTrue(any(fragment in e for e in rep.errors), f"no error containing {fragment!r}: {rep.errors}")
 
     def test_repository_is_clean(self):
-        rep, _ = validate_results.validate(REPO, today=TODAY)
+        rep, _ = validate_results.validate(REPO)
         self.assertEqual(rep.errors, [])
 
     def test_valid_improvement_passes(self):
