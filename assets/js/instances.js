@@ -60,7 +60,9 @@
         "<td class='num'>" + gap + "</td>" +
         "<td class='nw'><span class='status s-" + r.status + "'>" + esc(T.status[r.status]) + "</span></td>" +
         "<td class='rec'>" + records + "</td>" +
-        "<td>" + esc(T.llm4rail[r.llm4rail]) + "</td>" +
+        "<td>" + esc(T.llm4rail[r.llm4rail]) +
+          (r.llm4rail_primal == null ? "" :
+            "<br><a href='" + esc(r.evidence_url) + "'>" + num(r.llm4rail_primal) + "</a>") + "</td>" +
         "</tr>";
     }).join("") || "<tr><td colspan='9'>" + T.none + "</td></tr>";
     count.textContent = T.count(rows.length, all.length);
