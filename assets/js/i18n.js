@@ -12,7 +12,7 @@
         "miplib-easy": "Easy", "miplib-hard": "Hard"
       },
       status: { open: "Not proven optimal", optimal: "Optimal", no_bound: "No published bound" },
-      llm4rail: { pending: "No published result" },
+      llm4rail: { pending: "No published result", improved: "Improved", no_gain: "No improvement", resolved: "Resolved" },
       evidence: {
         library_reported: "Published by the benchmark library",
         library_optimum: "Marked optimal in the library’s solution file",
@@ -28,7 +28,7 @@
       count: function (n, t) { return n + " of " + t + " instances"; },
       none: "No instance matches these filters.",
       th: ["Instance", "Library / set", "Set", "Size", "Best known", "Best lower bound", "Gap", "Status", "Record", "LLM4Rail"],
-      tip: { best: "Best known", bound: "Best lower bound", gap: "Gap", record: "Record" },
+      tip: { best: "Best known", bound: "Best lower bound", verifiedObjective: "Verified objective", gurobiBound: "Gurobi lower bound", gap: "Gap", record: "Record" },
       chartGroups: { PESPlib: ["railway", "railway-variant"], TimPassLib: ["tpl-network", "tpl-pesplib"] }
     },
     zh: {
@@ -41,7 +41,7 @@
         "miplib-easy": "Easy", "miplib-hard": "Hard"
       },
       status: { open: "未证明最优", optimal: "已证明最优", no_bound: "无公开下界" },
-      llm4rail: { pending: "尚无公开结果" },
+      llm4rail: { pending: "尚无公开结果", improved: "已改进", no_gain: "未改进", resolved: "已解决" },
       evidence: {
         library_reported: "问题库公布的值",
         library_optimum: "问题库解文件标记为最优",
@@ -57,7 +57,7 @@
       count: function (n, t) { return "共 " + t + " 个实例，显示 " + n + " 个"; },
       none: "没有符合筛选条件的实例。",
       th: ["实例", "问题库 / 集合", "集合", "规模", "已知最好解", "最好下界", "差距", "状态", "纪录来源", "LLM4Rail"],
-      tip: { best: "已知最好解", bound: "最好下界", gap: "差距", record: "纪录来源" },
+      tip: { best: "已知最好解", bound: "最好下界", verifiedObjective: "校验目标值", gurobiBound: "Gurobi 下界", gap: "差距", record: "纪录来源" },
       chartGroups: { PESPlib: ["railway", "railway-variant"], TimPassLib: ["tpl-network", "tpl-pesplib"] }
     }
   };

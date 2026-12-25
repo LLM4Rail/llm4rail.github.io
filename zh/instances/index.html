@@ -52,7 +52,7 @@
     <div class="wrap">
       <p class="kicker">实例目录</p>
       <h1 id="cat-cap">铁路基准实例及其公开纪录</h1>
-      <p>目录收录四个问题库的 166 个模型条目，含同源变体。每个条目分别列出已知最好解、最好下界（如有）及其来源。LLM4Rail 一栏用于发布本项目验证后的结果。</p>
+      <p>目录收录四个问题库的 166 个模型条目，含同源变体。各条目列出可得的上下界。TimPassLib 展示本项目的校验目标值和同一次实验的 Gurobi 下界。</p>
     </div>
   </section>
 
@@ -70,7 +70,7 @@
         <thead>
           <tr>
             <th scope="col">实例</th><th scope="col">问题库 / 集合</th><th scope="col" class="num">规模</th>
-            <th scope="col" class="num">已知最好解</th><th scope="col" class="num">最好下界</th><th scope="col" class="num">差距</th>
+            <th scope="col" class="num">上界</th><th scope="col" class="num">下界</th><th scope="col" class="num">差距</th>
             <th scope="col">状态</th><th scope="col">纪录来源</th><th scope="col">LLM4Rail</th>
           </tr>
         </thead>
@@ -81,13 +81,14 @@
     <div class="dl">
       <a class="btn ghost" href="../../data/instances.csv" download>下载 CSV</a>
       <a class="btn ghost" href="../../data/instances.json" download>下载 JSON</a>
+      <a class="btn ghost" href="../../evidence/TimPassLib/results.csv" download>下载 TimPassLib Gurobi 基线</a>
     </div>
 
     <div class="callout">
       <h2>数据说明</h2>
-      <p>所有实例都是最小化问题。差距 =（已知最好解 − 最好下界）÷ |已知最好解|，上下界相等时差距为零。规模一栏中，PESPlib 和 TimPassLib 使用事件数 / 活动数，DISPLIB 使用列车数 / 作业数，MIPLIB 使用变量数 / 约束数。纪录来源分别链接上下界出处，悬停可查看证据说明。</p>
+      <p>所有实例都是最小化问题。相对差距 =（上界 − 下界）÷ |上界|，上下界相等时差距为零。规模一栏中，PESPlib 和 TimPassLib 使用事件数 / 活动数，DISPLIB 使用列车数 / 作业数，MIPLIB 使用变量数 / 约束数。纪录来源分别链接上下界出处，悬停可查看证据说明。</p>
       <p><strong>PESPlib</strong>：取自<a href="https://timpasslib.aalto.fi/pesplib.html">纪录表</a>，2026-11-11 读取。问题库注明其下界未经验证。</p>
-      <p><strong>TimPassLib</strong>：取自<a href="https://timpasslib.aalto.fi/solutions.html">解页面</a>，2026-11-11 读取，采用列出的最低总目标值和客流路径松弛下界。本站统一使用相对差距。</p>
+      <p><strong>TimPassLib</strong>：取自<a href="https://timpasslib.aalto.fi/solutions.html">解页面</a>，2026-11-11 读取，上界采用本项目的校验目标值，下界采用同一次实验的 Gurobi 下界，差距由这两项计算。未获得通过校验的运行图的案例以短横线表示。纪录来源链接至问题库公布的结果。</p>
       <p><strong>DISPLIB</strong>：逐实例比较 <a href="https://displib.github.io/">DISPLIB 2025 竞赛记录</a>、<a href="https://doi.org/10.1016/j.jrtpm.2026.100600">Fuchs 等（附录 B，表 B.8–B.15）</a>和 <a href="https://doi.org/10.4230/OASIcs.ATMOS.2026.6">Stärk 等（附录 A，表 5–7）</a>。当前采用的 98 个上界已用竞赛解或 <a href="https://git.zib.de/api/v4/projects/lstaerk%2Ftdpnw-instances/repository/files/solutions%2Fdisplib_problems_solutions_2026-07-03.zip/raw?ref=HEAD">Stärk 等的补充解文件</a>经官方验证程序复核。另有 14 个 Wabtec 上界采用 Fuchs 等的论文值，尚缺可复核的公开解文件。</p>
       <p>DISPLIB 下界来自注明出处的论文或目标值非负性。目录排除了与已验证解或已证明最优值冲突的报告值。Fuchs 等的模型采用连续时间和资源先后关系，与官方验证程序按事件次序检查可行性的方式有差异。保留的论文下界按报告值引用，证书尚未由本站逐一重放。Trautsch 等的表 3 按组汇总，未用于更新单个实例。</p>
       <p><strong>MIPLIB</strong> 的 <a href="https://miplib.zib.de/tag_easy.html">Easy</a> 和 <a href="https://miplib.zib.de/tag_hard.html">Hard</a> 是难度标签。上下界采用 <a href="https://miplib.zib.de/downloads/miplib2017-v37.solu">MIPLIB 2017 官方解文件第 37 版</a>标为最优的值。<a href="https://miplib.zib.de/instance_details_rail03.html">rail03</a> 详情页顶部目标值与第 37 版一致，其可下载解列表显示的是 −823.4828。</p>

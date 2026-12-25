@@ -3,6 +3,7 @@
   var I = window.LLM4RAIL_I18N, T = I.t;
   var data = (window.LLM4RAIL_DATA && window.LLM4RAIL_DATA.instances) || [];
   var fmtInt = function (n) { return Math.round(n).toLocaleString("en-US"); };
+  var fmtBound = function (n) { return n.toLocaleString("en-US", { maximumFractionDigits: 4 }); };
   var fmtPct = function (g, d) { return (g * 100).toFixed(d == null ? 1 : d) + "%"; };
   var NS = "http://www.w3.org/2000/svg";
   var state = { lib: "PESPlib", view: "chart" };
@@ -15,7 +16,19 @@
   }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function rowsFor(lib) {
-    return data.filter(function (d) { return d.library === lib && d.status === "open" && d.gap != null; });
+    var isTimPassLib = lib === "TimPassLib";
+    return data.filter(function (r) {
+      return r.library === lib && r.status === "open" && (isTimPassLib ? r.verified_gap : r.gap) != null;
+    }).map(function (r) {
+      return {
+        instance: r.instance,
+        set: r.set,
+        upper: isTimPassLib ? r.llm4rail_primal : r.best_known,
+        lower: isTimPassLib ? r.gurobi_lower_bound : r.best_bound,
+        gap: isTimPassLib ? r.verified_gap : r.gap,
+        record: r.record
+      };
+    });
   }
 
   var host = document.getElementById("gap-chart");
@@ -26,11 +39,11 @@
 
   function draw() {
     if (!host) return;
-    var rows = rowsFor(state.lib);
+    var rows = rowsFor(state.lib), isTimPassLib = state.lib === "TimPassLib";
     host.innerHTML = "";
     host.appendChild(tip);
     var W = Math.max(320, host.clientWidth);
-    var narrow = W < 560, left = narrow ? 128 : 150, right = narrow ? 44 : 60, top = 28, rowH = 22, barH = 12, grpH = 30;
+    var narrow = W < 560, left = narrow ? 128 : 150, right = isTimPassLib ? 78 : narrow ? 44 : 60, top = 28, rowH = 22, barH = 12, grpH = 30;
     var maxGap = Math.max.apply(null, rows.map(function (r) { return r.gap; }));
     var step = maxGap > 0.2 ? 0.1 : 0.01;
     var xMax = Math.ceil((maxGap + 1e-9) / step) * step;
@@ -61,7 +74,7 @@
 
     var maxR = rows.reduce(function (a, b) { return b.gap > a.gap ? b : a; }, rows[0]);
     var minR = rows.reduce(function (a, b) { return b.gap < a.gap ? b : a; }, rows[0]);
-    var dec = step < 0.1 ? 2 : 1;
+    var dec = isTimPassLib ? 4 : 1;
 
     layout.forEach(function (item) {
       if (item.type === "group") { svg.appendChild(el("text", { class: "grp", x: 0, y: item.y }, item.label)); return; }
@@ -76,10 +89,12 @@
       if (r === maxR || r === minR) g.appendChild(el("text", { class: "val", x: x0 + w + 6, y: cy + 4 }, fmtPct(r.gap, dec)));
       var show = function (evt) {
         tip.innerHTML = "<b>" + esc(r.instance) + "</b> · " + esc(T.set[r.set]) + "<br>" +
-          "<span class='k'>" + T.tip.best + "</span> " + fmtInt(r.best_known) + "<br>" +
-          "<span class='k'>" + T.tip.bound + "</span> " + fmtInt(r.best_bound) + "<br>" +
-          "<span class='k'>" + T.tip.gap + "</span> " + fmtPct(r.gap, dec) + "<br>" +
-          "<span class='k'>" + T.tip.record + "</span> " + esc(r.record);
+          "<span class='k'>" + (isTimPassLib ? T.tip.verifiedObjective : T.tip.best) + "</span> " +
+          fmtInt(r.upper) + "<br>" +
+          "<span class='k'>" + (isTimPassLib ? T.tip.gurobiBound : T.tip.bound) + "</span> " +
+          fmtBound(r.lower) + "<br>" +
+          "<span class='k'>" + T.tip.gap + "</span> " + fmtPct(r.gap, dec) +
+          (isTimPassLib ? "" : "<br><span class='k'>" + T.tip.record + "</span> " + esc(r.record));
         var box = host.getBoundingClientRect();
         var px = evt && evt.clientX ? evt.clientX - box.left : x0 + w;
         tip.style.left = Math.min(Math.max(8, px + 14), box.width - tip.offsetWidth - 8) + "px";
@@ -98,12 +113,18 @@
 
   function table() {
     if (!tableBox) return;
-    var rows = rowsFor(state.lib), dec = state.lib === "TimPassLib" ? 2 : 1;
-    var h = "<table><thead><tr><th>" + T.th[0] + "</th><th>" + T.th[2] + "</th><th class='num'>" + T.th[4] + "</th><th class='num'>" +
-            T.th[5] + "</th><th class='num'>" + T.th[6] + "</th><th>" + T.th[8] + "</th></tr></thead><tbody>";
+    var rows = rowsFor(state.lib), isTimPassLib = state.lib === "TimPassLib";
+    var dec = isTimPassLib ? 4 : 1;
+    var h = "<table><thead><tr><th>" + T.th[0] + "</th><th>" + T.th[2] + "</th><th class='num'>" +
+            (isTimPassLib ? T.tip.verifiedObjective : T.th[4]) + "</th><th class='num'>" +
+            (isTimPassLib ? T.tip.gurobiBound : T.th[5]) + "</th><th class='num'>" + T.th[6] + "</th>" +
+            (isTimPassLib ? "" : "<th>" + T.th[8] + "</th>") + "</tr></thead><tbody>";
     rows.forEach(function (r) {
-      h += "<tr><td class='mono'>" + esc(r.instance) + "</td><td class='nw'>" + esc(T.set[r.set]) + "</td><td class='num'>" + fmtInt(r.best_known) +
-           "</td><td class='num'>" + fmtInt(r.best_bound) + "</td><td class='num'>" + fmtPct(r.gap, dec) + "</td><td>" + esc(r.record) + "</td></tr>";
+      h += "<tr><td class='mono'>" + esc(r.instance) + "</td><td class='nw'>" + esc(T.set[r.set]) +
+           "</td><td class='num'>" + fmtInt(r.upper) +
+           "</td><td class='num'>" + fmtBound(r.lower) +
+           "</td><td class='num'>" + fmtPct(r.gap, dec) + "</td>" +
+           (isTimPassLib ? "" : "<td>" + esc(r.record) + "</td>") + "</tr>";
     });
     tableBox.innerHTML = h + "</tbody></table>";
   }

@@ -133,7 +133,7 @@
             <h3>TimPassLib</h3>
             <p>Periodic timetabling and passenger routing optimised together. Networks include S-Bahn Hamburg, the Swiss long-distance network, the regional, long-distance and metro networks from LinTim, and the 16 PESPlib railway networks with passenger demand.</p>
             <ul class="facts">
-              <li>All 21 tracked data sets remain open, with gaps from 0.1% to 3.1%.</li>
+              <li>All 21 tracked data sets remain open. The Gurobi run produced 12 verified timetables.</li>
               <li>A Python verifier checks a timetable and computes optimal routing.</li>
             </ul>
             <a class="more" href="instances/index.html#TimPassLib">21 data sets in the catalogue →</a>
@@ -170,7 +170,7 @@
         <div class="sec-num">03</div>
         <div>
           <h2 id="g-h">Where the gaps are</h2>
-          <p>The tracked PESPlib instances sit 30% to 50% from their lower bounds. The 21 TimPassLib data sets in the catalogue have gaps from 0.1% to 3.1%. DISPLIB has 38 instances with a positive gap.</p>
+          <p>The tracked PESPlib instances sit 30% to 50% from their lower bounds. The chart shows gaps for the 12 verified TimPassLib timetables. DISPLIB has 38 instances with a positive gap.</p>
         </div>
       </div>
       <div class="sec-body">
@@ -178,7 +178,7 @@
           <div class="chart-top">
             <div>
               <h3>Relative gap per instance</h3>
-              <p>(best known − best lower bound) ÷ |best known| · hover a bar for the values</p>
+              <p>(upper bound − lower bound) ÷ |upper bound| · hover a bar for the values</p>
             </div>
             <div class="controls">
               <div class="seg" role="group" aria-label="Library">
@@ -195,7 +195,7 @@
           <div id="gap-table" class="table-box" hidden></div>
           <div class="legend" id="gap-legend"><span><i class="sw-rail"></i>Railway and railway variants</span></div>
           <p class="source" data-src="PESPlib">Source: <a href="https://timpasslib.aalto.fi/pesplib.html">PESPlib records table</a>, read 2026-11-11. PESPlib notes that lower bounds are not verified.</p>
-          <p class="source" data-src="TimPassLib" hidden>Source: <a href="https://timpasslib.aalto.fi/solutions.html">TimPassLib solutions page</a>, read 2026-11-11. Lower bounds come from the library's routing relaxation.</p>
+          <p class="source" data-src="TimPassLib" hidden>TimPassLib gaps use the verified objective and the Gurobi lower bound from the same run. <a href="evidence/TimPassLib/results.csv">Download all 21 run results</a>.</p>
         </div>
       </div>
     </section>

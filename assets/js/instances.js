@@ -7,9 +7,9 @@
   var libs = ["PESPlib", "TimPassLib", "DISPLIB", "MIPLIB 2017"];
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function num(n) {
+  function num(n, digits) {
     if (n == null || n === "") return "–";
-    return Number.isInteger(n) ? n.toLocaleString("en-US") : n.toLocaleString("en-US", { maximumFractionDigits: 2 });
+    return Number.isInteger(n) ? n.toLocaleString("en-US") : n.toLocaleString("en-US", { maximumFractionDigits: digits == null ? 2 : digits });
   }
   function opt(value, label) { var o = document.createElement("option"); o.value = value; o.textContent = label; return o; }
   function recordLink(label, record, source, evidence) {
@@ -45,7 +45,16 @@
     body.innerHTML = rows.map(function (r) {
       var u = r.size_kind ? T.size[r.size_kind] : null;
       var size = u ? "<span class='lib'>" + num(r.n1) + esc(u[0]) + "</span><span class='sub'>" + num(r.n2) + esc(u[1]) + "</span>" : "–";
-      var gap = r.gap == null ? "–" : r.gap === 0 ? "0%" : (r.gap * 100).toFixed(r.gap < 0.1 ? 2 : 1) + "%";
+      var isTimPassLib = r.library === "TimPassLib";
+      var upper = isTimPassLib ? r.llm4rail_primal : r.best_known;
+      var lower = isTimPassLib ? r.gurobi_lower_bound : r.best_bound;
+      var objective = num(upper);
+      if (isTimPassLib && upper != null) {
+        objective = "<a href='" + esc(r.evidence_url) + "' title='" + esc(T.tip.verifiedObjective) + "'>" + objective + "</a>";
+      }
+      var gapValue = isTimPassLib ? r.verified_gap : r.gap;
+      var gap = gapValue == null ? "–" : gapValue === 0 ? "0%" :
+        (gapValue * 100).toFixed(isTimPassLib ? 4 : gapValue < 0.1 ? 2 : 1) + "%";
       var sharedRecord = r.source === r.bound_source && r.record === r.bound_record && r.upper_evidence === r.bound_evidence;
       var records = recordLink(sharedRecord ? T.source.both : T.source.upper, r.record, r.source, r.upper_evidence);
       if (r.bound_source && !sharedRecord) {
@@ -55,12 +64,14 @@
         "<td class='mono'>" + esc(r.instance) + "</td>" +
         "<td><span class='lib'>" + esc(r.library) + "</span><span class='sub'>" + esc(T.set[r.set]) + "</span></td>" +
         "<td class='num'>" + size + "</td>" +
-        "<td class='num'>" + num(r.best_known) + "</td>" +
-        "<td class='num'>" + num(r.best_bound) + "</td>" +
+        "<td class='num'>" + objective + "</td>" +
+        "<td class='num'>" + num(lower, isTimPassLib ? 4 : 2) + "</td>" +
         "<td class='num'>" + gap + "</td>" +
         "<td class='nw'><span class='status s-" + r.status + "'>" + esc(T.status[r.status]) + "</span></td>" +
         "<td class='rec'>" + records + "</td>" +
-        "<td>" + esc(T.llm4rail[r.llm4rail]) + "</td>" +
+        "<td>" + esc(T.llm4rail[r.llm4rail]) +
+          (isTimPassLib || r.llm4rail_primal == null ? "" :
+            "<br><a href='" + esc(r.evidence_url) + "'>" + num(r.llm4rail_primal) + "</a>") + "</td>" +
         "</tr>";
     }).join("") || "<tr><td colspan='9'>" + T.none + "</td></tr>";
     count.textContent = T.count(rows.length, all.length);

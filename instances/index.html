@@ -52,7 +52,7 @@
     <div class="wrap">
       <p class="kicker">Instance catalogue</p>
       <h1 id="cat-cap">Railway benchmark instances and their published records</h1>
-      <p>The catalogue tracks 166 model entries from four libraries, including variants. Each entry lists the best known solution, the best lower bound where available, and their sources. The LLM4Rail column is for verified project results.</p>
+      <p>The catalogue tracks 166 model entries from four libraries, including variants. Each entry lists upper and lower bounds where available. TimPassLib shows the verified objective and Gurobi lower bound from the project run.</p>
     </div>
   </section>
 
@@ -70,8 +70,8 @@
         <thead>
           <tr>
             <th scope="col">Instance</th><th scope="col">Library / set</th><th scope="col" class="num">Size</th>
-            <th scope="col" class="num">Best known</th><th scope="col" class="num">Best lower bound</th><th scope="col" class="num">Gap</th>
-            <th scope="col">Status</th><th scope="col">Record</th><th scope="col">LLM4Rail</th>
+            <th scope="col" class="num">Upper bound</th><th scope="col" class="num">Lower bound</th><th scope="col" class="num">Gap</th>
+            <th scope="col">Status</th><th scope="col">Published records</th><th scope="col">LLM4Rail</th>
           </tr>
         </thead>
         <tbody id="rows"></tbody>
@@ -81,13 +81,14 @@
     <div class="dl">
       <a class="btn ghost" href="../data/instances.csv" download>Download CSV</a>
       <a class="btn ghost" href="../data/instances.json" download>Download JSON</a>
+      <a class="btn ghost" href="../evidence/TimPassLib/results.csv" download>Download TimPassLib Gurobi baseline</a>
     </div>
 
     <div class="callout">
       <h2>Notes on the data</h2>
-      <p>All instances are minimisation problems. Gap = (best known − best lower bound) ÷ |best known|, with zero gap when the bounds are equal. Size is events / activities for PESPlib and TimPassLib, trains / operations for DISPLIB, and variables / constraints for MIPLIB. The record column links to the source for each bound and describes the evidence on hover.</p>
+      <p>All instances are minimisation problems. Relative gap is (upper bound − lower bound) ÷ |upper bound|, with zero gap when the bounds are equal. Size is events / activities for PESPlib and TimPassLib, trains / operations for DISPLIB, and variables / constraints for MIPLIB. The record column links to the source for each bound and describes the evidence on hover.</p>
       <p><strong>PESPlib</strong>: <a href="https://timpasslib.aalto.fi/pesplib.html">records table</a>, read 2026-11-11. The library states that lower bounds are not verified.</p>
-      <p><strong>TimPassLib</strong>: <a href="https://timpasslib.aalto.fi/solutions.html">solutions page</a>, read 2026-11-11. We use the lowest listed total objective and the lower bound from the passenger routing relaxation. The catalogue uses relative gaps throughout.</p>
+      <p><strong>TimPassLib</strong>: <a href="https://timpasslib.aalto.fi/solutions.html">solutions page</a>, read 2026-11-11. The Upper bound, Lower bound and Gap columns show the project's verified objective, the Gurobi lower bound from the same run, and the gap between them. Cases without a verified timetable display dashes. The published records link to the library's results.</p>
       <p><strong>DISPLIB</strong>: we compare the <a href="https://displib.github.io/">DISPLIB 2025 competition records</a>, <a href="https://doi.org/10.1016/j.jrtpm.2026.100600">Fuchs et al. (Appendix B, Tables B.8–B.15)</a>, and <a href="https://doi.org/10.4230/OASIcs.ATMOS.2026.6">Stärk et al. (Appendix A, Tables 5–7)</a>. The official verifier confirms 98 of the selected upper bounds using competition solutions or the <a href="https://git.zib.de/api/v4/projects/lstaerk%2Ftdpnw-instances/repository/files/solutions%2Fdisplib_problems_solutions_2026-07-03.zip/raw?ref=HEAD">supplementary solutions from Stärk et al.</a>. The other 14 are Wabtec values reported by Fuchs et al. for which we found no public solution files to check.</p>
       <p>DISPLIB lower bounds come from the cited papers or the nonnegativity of the objective. We exclude reported values that conflict with verified solutions or proven optima. Fuchs et al. model resource precedence in continuous time, while the official verifier checks the order of events. The catalogue attributes the retained paper bounds to their authors. Individual lower-bound certificates have yet to be replayed for the catalogue. Table 3 of Trautsch et al. reports aggregate results and supplies no individual values.</p>
       <p><strong>MIPLIB</strong>: <a href="https://miplib.zib.de/tag_easy.html">Easy</a> and <a href="https://miplib.zib.de/tag_hard.html">Hard</a> are difficulty tags. Both bounds use the values marked optimal in the <a href="https://miplib.zib.de/downloads/miplib2017-v37.solu">MIPLIB 2017 solution file, version 37</a>. The objective at the top of the <a href="https://miplib.zib.de/instance_details_rail03.html">rail03</a> details page agrees with v37. Its downloadable solution list shows −823.4828.</p>

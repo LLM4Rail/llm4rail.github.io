@@ -1,0 +1,566 @@
+
+Gurobi 14.0.0 (linux64, Python) logging started Thu Dec 24 08:52:12 2026
+
+Set parameter LogToConsole to value 0
+Set parameter TimeLimit to value 9000
+Set parameter MIPGap to value 0
+Set parameter MIPGapAbs to value 0
+Set parameter LogFile to value "./logs/run.NtITXeO3/R4L4.gurobi.log"
+Set parameter Threads to value 8
+Read LP format model from file ./models/R4L4/model.lp
+Reading time = 15.15 seconds
+passenger_cost: 3026552 rows, 6896398 columns, 19809961 nonzeros
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  9000
+MIPGap  0
+MIPGapAbs  0
+LogToConsole  0
+Threads  8
+
+Optimize a model with 3026552 rows, 6896398 columns and 19809961 nonzeros (Min)
+Model fingerprint: 0xcc1b69fc
+Model has 92317 linear objective coefficients
+Variable types: 6795697 continuous, 100701 integer (74564 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+06]
+  Objective range  [1e+00, 2e+02]
+  Bounds range     [1e+00, 4e+06]
+  RHS range        [1e+00, 4e+06]
+
+Presolve removed 0 rows and 1 columns (presolve time = 5s)...
+Presolve removed 1152168 rows and 1355124 columns (presolve time = 10s)...
+Presolve removed 1162216 rows and 1403287 columns (presolve time = 16s)...
+Presolve removed 1162252 rows and 1403446 columns (presolve time = 20s)...
+Presolve removed 1162252 rows and 1403446 columns (presolve time = 25s)...
+Presolve removed 1588806 rows and 1830000 columns (presolve time = 30s)...
+Presolve removed 1678086 rows and 1919280 columns (presolve time = 35s)...
+Presolve removed 1678086 rows and 1921633 columns (presolve time = 41s)...
+Presolve removed 1678086 rows and 1921633 columns (presolve time = 45s)...
+Presolve removed 1678523 rows and 1922509 columns (presolve time = 51s)...
+Presolve removed 1678523 rows and 1922509 columns (presolve time = 55s)...
+Presolve removed 1678523 rows and 1922547 columns (presolve time = 61s)...
+Presolve removed 1678523 rows and 1922551 columns (presolve time = 65s)...
+Presolve removed 1794849 rows and 2038877 columns (presolve time = 71s)...
+Presolve removed 1794849 rows and 2038877 columns (presolve time = 75s)...
+Presolve removed 1794849 rows and 2038881 columns (presolve time = 80s)...
+Presolve removed 1794849 rows and 2038881 columns (presolve time = 85s)...
+Presolve removed 1794853 rows and 2039501 columns (presolve time = 91s)...
+Presolve removed 1794853 rows and 2039501 columns (presolve time = 96s)...
+Presolve removed 1794853 rows and 2039501 columns (presolve time = 101s)...
+Presolve removed 1794853 rows and 2039503 columns (presolve time = 105s)...
+Presolve removed 1802834 rows and 2047484 columns (presolve time = 110s)...
+Presolve removed 1802834 rows and 2047488 columns (presolve time = 115s)...
+Presolve removed 1802834 rows and 2047488 columns (presolve time = 120s)...
+Presolve removed 1802836 rows and 2047518 columns (presolve time = 125s)...
+Presolve removed 1802836 rows and 2047657 columns (presolve time = 130s)...
+Presolve removed 1803859 rows and 2048680 columns (presolve time = 135s)...
+Presolve removed 1803859 rows and 2048680 columns (presolve time = 140s)...
+Presolve removed 1803859 rows and 2048680 columns (presolve time = 145s)...
+Presolve removed 1803861 rows and 2048685 columns (presolve time = 152s)...
+Presolve removed 1803861 rows and 2048685 columns (presolve time = 155s)...
+Presolve removed 1803861 rows and 2048685 columns (presolve time = 160s)...
+Presolve removed 1953792 rows and 2049134 columns (presolve time = 165s)...
+Presolve removed 1953792 rows and 2049137 columns (presolve time = 170s)...
+Presolve removed 1954784 rows and 2052075 columns (presolve time = 175s)...
+Presolve removed 1961431 rows and 2058841 columns (presolve time = 180s)...
+Presolve removed 1961442 rows and 2058841 columns (presolve time = 185s)...
+Presolve removed 1961711 rows and 2059767 columns (presolve time = 190s)...
+Presolve removed 1961711 rows and 2059876 columns (presolve time = 196s)...
+Presolve removed 1962871 rows and 2061217 columns (presolve time = 202s)...
+Presolve removed 1962871 rows and 2061217 columns (presolve time = 205s)...
+Presolve removed 1963362 rows and 2061874 columns (presolve time = 210s)...
+Presolve removed 1963362 rows and 2061874 columns (presolve time = 215s)...
+Presolve removed 1963362 rows and 2061874 columns (presolve time = 220s)...
+Presolve removed 1963362 rows and 2061874 columns (presolve time = 230s)...
+Presolve removed 1963362 rows and 2061874 columns (presolve time = 230s)...
+Presolve removed 1963431 rows and 2062022 columns (presolve time = 236s)...
+Presolve removed 1963348 rows and 2061939 columns
+Presolve time: 235.82s
+Presolved: 1063204 rows, 4834459 columns, 14494665 nonzeros
+Variable types: 4737670 continuous, 96789 integer (79580 binary)
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Root barrier log...
+
+Elapsed ordering time = 5s
+Elapsed ordering time = 10s
+Elapsed ordering time = 15s
+Elapsed ordering time = 20s
+Elapsed ordering time = 25s
+Elapsed ordering time = 30s
+Elapsed ordering time = 35s
+Elapsed ordering time = 40s
+Elapsed ordering time = 45s
+Elapsed ordering time = 50s
+Elapsed ordering time = 55s
+Elapsed ordering time = 60s
+Elapsed ordering time = 65s
+Elapsed ordering time = 70s
+Elapsed ordering time = 75s
+Elapsed ordering time = 80s
+Elapsed ordering time = 85s
+Elapsed ordering time = 90s
+Elapsed ordering time = 95s
+Elapsed ordering time = 100s
+Elapsed ordering time = 105s
+Elapsed ordering time = 110s
+Elapsed ordering time = 115s
+Elapsed ordering time = 120s
+Elapsed ordering time = 125s
+Elapsed ordering time = 130s
+Elapsed ordering time = 135s
+Elapsed ordering time = 140s
+Elapsed ordering time = 145s
+Elapsed ordering time = 150s
+Elapsed ordering time = 155s
+Elapsed ordering time = 160s
+Elapsed ordering time = 165s
+Elapsed ordering time = 170s
+Elapsed ordering time = 175s
+Elapsed ordering time = 180s
+Elapsed ordering time = 185s
+Elapsed ordering time = 190s
+Elapsed ordering time = 195s
+Elapsed ordering time = 200s
+Elapsed ordering time = 205s
+Elapsed ordering time = 210s
+Elapsed ordering time = 215s
+Elapsed ordering time = 220s
+Elapsed ordering time = 225s
+Elapsed ordering time = 230s
+Elapsed ordering time = 235s
+Elapsed ordering time = 240s
+Elapsed ordering time = 245s
+Elapsed ordering time = 250s
+Elapsed ordering time = 255s
+Elapsed ordering time = 260s
+Elapsed ordering time = 265s
+Elapsed ordering time = 270s
+Elapsed ordering time = 275s
+Elapsed ordering time = 280s
+Elapsed ordering time = 285s
+Elapsed ordering time = 290s
+Elapsed ordering time = 295s
+Elapsed ordering time = 300s
+Elapsed ordering time = 305s
+Elapsed ordering time = 310s
+Elapsed ordering time = 315s
+Elapsed ordering time = 320s
+Elapsed ordering time = 325s
+Elapsed ordering time = 330s
+Elapsed ordering time = 335s
+Elapsed ordering time = 340s
+Elapsed ordering time = 345s
+Elapsed ordering time = 350s
+Elapsed ordering time = 355s
+Elapsed ordering time = 360s
+Elapsed ordering time = 365s
+Elapsed ordering time = 370s
+Elapsed ordering time = 375s
+Elapsed ordering time = 380s
+Elapsed ordering time = 385s
+Elapsed ordering time = 390s
+Elapsed ordering time = 395s
+Elapsed ordering time = 400s
+Elapsed ordering time = 405s
+Elapsed ordering time = 410s
+Elapsed ordering time = 415s
+Elapsed ordering time = 420s
+Elapsed ordering time = 425s
+Elapsed ordering time = 430s
+Elapsed ordering time = 435s
+Elapsed ordering time = 440s
+Elapsed ordering time = 445s
+Elapsed ordering time = 450s
+Elapsed ordering time = 455s
+Elapsed ordering time = 460s
+Elapsed ordering time = 465s
+Elapsed ordering time = 470s
+Elapsed ordering time = 475s
+Elapsed ordering time = 480s
+Elapsed ordering time = 485s
+Elapsed ordering time = 490s
+Elapsed ordering time = 495s
+Elapsed ordering time = 500s
+Elapsed ordering time = 505s
+Elapsed ordering time = 510s
+Elapsed ordering time = 515s
+Elapsed ordering time = 520s
+Elapsed ordering time = 525s
+Elapsed ordering time = 530s
+Elapsed ordering time = 535s
+Elapsed ordering time = 540s
+Elapsed ordering time = 545s
+Elapsed ordering time = 550s
+Elapsed ordering time = 555s
+Elapsed ordering time = 560s
+Elapsed ordering time = 565s
+Elapsed ordering time = 570s
+Elapsed ordering time = 575s
+Elapsed ordering time = 580s
+Elapsed ordering time = 585s
+Elapsed ordering time = 590s
+Elapsed ordering time = 595s
+Elapsed ordering time = 600s
+Elapsed ordering time = 605s
+Elapsed ordering time = 610s
+Elapsed ordering time = 615s
+Elapsed ordering time = 620s
+Elapsed ordering time = 625s
+Elapsed ordering time = 630s
+Elapsed ordering time = 635s
+Elapsed ordering time = 640s
+Elapsed ordering time = 645s
+Elapsed ordering time = 650s
+Elapsed ordering time = 655s
+Elapsed ordering time = 660s
+Elapsed ordering time = 665s
+Elapsed ordering time = 670s
+Elapsed ordering time = 675s
+Elapsed ordering time = 680s
+Elapsed ordering time = 685s
+Elapsed ordering time = 690s
+Elapsed ordering time = 695s
+Elapsed ordering time = 700s
+Elapsed ordering time = 705s
+Elapsed ordering time = 710s
+Elapsed ordering time = 715s
+Elapsed ordering time = 720s
+Elapsed ordering time = 725s
+Elapsed ordering time = 730s
+Elapsed ordering time = 735s
+Elapsed ordering time = 740s
+Elapsed ordering time = 745s
+Elapsed ordering time = 750s
+Elapsed ordering time = 755s
+Elapsed ordering time = 760s
+Elapsed ordering time = 765s
+Elapsed ordering time = 770s
+Elapsed ordering time = 775s
+Elapsed ordering time = 780s
+Elapsed ordering time = 785s
+Elapsed ordering time = 790s
+Elapsed ordering time = 795s
+Elapsed ordering time = 800s
+Elapsed ordering time = 805s
+Elapsed ordering time = 810s
+Elapsed ordering time = 815s
+Elapsed ordering time = 820s
+Elapsed ordering time = 825s
+Elapsed ordering time = 830s
+Elapsed ordering time = 835s
+Elapsed ordering time = 840s
+Elapsed ordering time = 845s
+Elapsed ordering time = 850s
+Elapsed ordering time = 855s
+Elapsed ordering time = 860s
+Elapsed ordering time = 865s
+Elapsed ordering time = 870s
+Elapsed ordering time = 875s
+Elapsed ordering time = 880s
+Elapsed ordering time = 885s
+Elapsed ordering time = 890s
+Elapsed ordering time = 895s
+Elapsed ordering time = 900s
+Elapsed ordering time = 905s
+Elapsed ordering time = 910s
+Elapsed ordering time = 915s
+Elapsed ordering time = 920s
+Elapsed ordering time = 925s
+Elapsed ordering time = 930s
+Elapsed ordering time = 935s
+Elapsed ordering time = 940s
+Elapsed ordering time = 945s
+Elapsed ordering time = 950s
+Elapsed ordering time = 955s
+Elapsed ordering time = 960s
+Elapsed ordering time = 965s
+Elapsed ordering time = 970s
+Elapsed ordering time = 975s
+Elapsed ordering time = 980s
+Elapsed ordering time = 985s
+Elapsed ordering time = 990s
+Elapsed ordering time = 995s
+Elapsed ordering time = 1000s
+Elapsed ordering time = 1005s
+Elapsed ordering time = 1010s
+Elapsed ordering time = 1015s
+Elapsed ordering time = 1020s
+Elapsed ordering time = 1025s
+Elapsed ordering time = 1030s
+Elapsed ordering time = 1035s
+Elapsed ordering time = 1040s
+Elapsed ordering time = 1045s
+Elapsed ordering time = 1050s
+Elapsed ordering time = 1055s
+Elapsed ordering time = 1060s
+Elapsed ordering time = 1065s
+Elapsed ordering time = 1076s
+Elapsed ordering time = 1080s
+Elapsed ordering time = 1085s
+Elapsed ordering time = 1090s
+Elapsed ordering time = 1095s
+Elapsed ordering time = 1100s
+Elapsed ordering time = 1105s
+Elapsed ordering time = 1110s
+Elapsed ordering time = 1115s
+Elapsed ordering time = 1120s
+Elapsed ordering time = 1125s
+Elapsed ordering time = 1130s
+Elapsed ordering time = 1135s
+Elapsed ordering time = 1140s
+Elapsed ordering time = 1145s
+Elapsed ordering time = 1150s
+Elapsed ordering time = 1155s
+Elapsed ordering time = 1160s
+Elapsed ordering time = 1165s
+Elapsed ordering time = 1170s
+Elapsed ordering time = 1175s
+Elapsed ordering time = 1180s
+Elapsed ordering time = 1185s
+Elapsed ordering time = 1190s
+Elapsed ordering time = 1195s
+Elapsed ordering time = 1200s
+Elapsed ordering time = 1205s
+Elapsed ordering time = 1210s
+Elapsed ordering time = 1215s
+Elapsed ordering time = 1220s
+Elapsed ordering time = 1225s
+Elapsed ordering time = 1230s
+Elapsed ordering time = 1235s
+Elapsed ordering time = 1240s
+Elapsed ordering time = 1245s
+Elapsed ordering time = 1250s
+Elapsed ordering time = 1255s
+Elapsed ordering time = 1260s
+Elapsed ordering time = 1265s
+Elapsed ordering time = 1270s
+Elapsed ordering time = 1275s
+Elapsed ordering time = 1280s
+Elapsed ordering time = 1285s
+Elapsed ordering time = 1290s
+Elapsed ordering time = 1295s
+Elapsed ordering time = 1300s
+Elapsed ordering time = 1305s
+Elapsed ordering time = 1310s
+Elapsed ordering time = 1315s
+Elapsed ordering time = 1320s
+Elapsed ordering time = 1325s
+Elapsed ordering time = 1330s
+Elapsed ordering time = 1335s
+Elapsed ordering time = 1340s
+Elapsed ordering time = 1345s
+Elapsed ordering time = 1350s
+Elapsed ordering time = 1355s
+Elapsed ordering time = 1360s
+Elapsed ordering time = 1365s
+Elapsed ordering time = 1370s
+Elapsed ordering time = 1375s
+Elapsed ordering time = 1380s
+Elapsed ordering time = 1385s
+Elapsed ordering time = 1390s
+Elapsed ordering time = 1395s
+Elapsed ordering time = 1400s
+Elapsed ordering time = 1405s
+Elapsed ordering time = 1410s
+Elapsed ordering time = 1415s
+Elapsed ordering time = 1420s
+Elapsed ordering time = 1425s
+Elapsed ordering time = 1430s
+Elapsed ordering time = 1435s
+Elapsed ordering time = 1440s
+Elapsed ordering time = 1445s
+Elapsed ordering time = 1450s
+Elapsed ordering time = 1455s
+Elapsed ordering time = 1460s
+Elapsed ordering time = 1465s
+Elapsed ordering time = 1470s
+Elapsed ordering time = 1475s
+Elapsed ordering time = 1480s
+Elapsed ordering time = 1485s
+Elapsed ordering time = 1490s
+Elapsed ordering time = 1495s
+Elapsed ordering time = 1500s
+Elapsed ordering time = 1505s
+Elapsed ordering time = 1510s
+Elapsed ordering time = 1515s
+Elapsed ordering time = 1520s
+Elapsed ordering time = 1525s
+Elapsed ordering time = 1530s
+Elapsed ordering time = 1535s
+Elapsed ordering time = 1540s
+Elapsed ordering time = 1545s
+Elapsed ordering time = 1550s
+Elapsed ordering time = 1555s
+Elapsed ordering time = 1560s
+Elapsed ordering time = 1565s
+Elapsed ordering time = 1570s
+Elapsed ordering time = 1575s
+Elapsed ordering time = 1580s
+Elapsed ordering time = 1585s
+Elapsed ordering time = 1590s
+Elapsed ordering time = 1595s
+Elapsed ordering time = 1600s
+Elapsed ordering time = 1605s
+Elapsed ordering time = 1610s
+Elapsed ordering time = 1615s
+Elapsed ordering time = 1620s
+Elapsed ordering time = 1625s
+Elapsed ordering time = 1630s
+Elapsed ordering time = 1635s
+Elapsed ordering time = 1640s
+Elapsed ordering time = 1645s
+Elapsed ordering time = 1650s
+Elapsed ordering time = 1655s
+Elapsed ordering time = 1660s
+Elapsed ordering time = 1665s
+Elapsed ordering time = 1670s
+Elapsed ordering time = 1675s
+Elapsed ordering time = 1680s
+Elapsed ordering time = 1685s
+Elapsed ordering time = 1690s
+Elapsed ordering time = 1695s
+Elapsed ordering time = 1700s
+Elapsed ordering time = 1705s
+Elapsed ordering time = 1710s
+Elapsed ordering time = 1715s
+Elapsed ordering time = 1720s
+Elapsed ordering time = 1725s
+Elapsed ordering time = 1730s
+Elapsed ordering time = 1735s
+Elapsed ordering time = 1740s
+Elapsed ordering time = 1745s
+Elapsed ordering time = 1750s
+Elapsed ordering time = 1755s
+Elapsed ordering time = 1760s
+Elapsed ordering time = 1765s
+Elapsed ordering time = 1770s
+Elapsed ordering time = 1775s
+Elapsed ordering time = 1780s
+Elapsed ordering time = 1785s
+Elapsed ordering time = 1790s
+Elapsed ordering time = 1795s
+Elapsed ordering time = 1800s
+Elapsed ordering time = 1805s
+Elapsed ordering time = 1810s
+Elapsed ordering time = 1815s
+Elapsed ordering time = 1820s
+Elapsed ordering time = 1825s
+Elapsed ordering time = 1830s
+Elapsed ordering time = 1835s
+Elapsed ordering time = 1840s
+Elapsed ordering time = 1845s
+Elapsed ordering time = 1850s
+Elapsed ordering time = 1855s
+Elapsed ordering time = 1860s
+Elapsed ordering time = 1865s
+Elapsed ordering time = 1870s
+Elapsed ordering time = 1875s
+Elapsed ordering time = 1880s
+Elapsed ordering time = 1885s
+Elapsed ordering time = 1890s
+Elapsed ordering time = 1895s
+Elapsed ordering time = 1900s
+Elapsed ordering time = 1905s
+Elapsed ordering time = 1910s
+Elapsed ordering time = 1915s
+Elapsed ordering time = 1920s
+Elapsed ordering time = 1925s
+Elapsed ordering time = 1930s
+Elapsed ordering time = 1935s
+Elapsed ordering time = 1940s
+Elapsed ordering time = 1945s
+Elapsed ordering time = 1950s
+Elapsed ordering time = 1955s
+Elapsed ordering time = 1960s
+Elapsed ordering time = 1965s
+Elapsed ordering time = 1970s
+Elapsed ordering time = 1975s
+Elapsed ordering time = 1980s
+Elapsed ordering time = 1985s
+Elapsed ordering time = 1990s
+Elapsed ordering time = 1995s
+Elapsed ordering time = 2000s
+Elapsed ordering time = 2005s
+Elapsed ordering time = 2010s
+Elapsed ordering time = 2015s
+Elapsed ordering time = 2020s
+Elapsed ordering time = 2025s
+Elapsed ordering time = 2030s
+Elapsed ordering time = 2035s
+Elapsed ordering time = 2040s
+Elapsed ordering time = 2045s
+Elapsed ordering time = 2050s
+Elapsed ordering time = 2055s
+Elapsed ordering time = 2060s
+Elapsed ordering time = 2065s
+Elapsed ordering time = 2070s
+Ordering time: 2072.34s
+
+Barrier statistics:
+ AA' NZ     : 1.437e+07
+ Factor NZ  : 3.059e+09 (roughly 27.0 GB of memory)
+ Factor Ops : 3.634e+13 (roughly 500 seconds per iteration)
+ Threads    : 5
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   5.52377537e+15 -4.31154812e+17  1.36e+09 2.45e+04  2.97e+11  2430s
+   1   3.95793552e+15 -3.48184210e+17  9.11e+08 3.87e+04  1.93e+11  2432s
+   2   2.20354587e+15 -1.93858140e+17  4.86e+08 2.91e-10  9.38e+10  2434s
+   3   6.75420561e+14 -1.04128273e+17  1.45e+08 6.98e-10  3.15e+10  2435s
+   4   1.75921690e+14 -4.09956896e+16  3.75e+07 1.51e-09  9.40e+09  2437s
+   5   4.47533308e+13 -1.67738903e+16  9.64e+06 3.57e-10  2.99e+09  2439s
+   6   2.47906732e+13 -1.04386117e+16  5.41e+06 9.31e-10  1.76e+09  2440s
+   7   2.23975534e+13 -9.73862649e+15  4.86e+06 4.66e-10  1.63e+09  2444s
+   8   1.92651107e+13 -8.93796936e+15  4.15e+06 5.82e-10  1.44e+09  2447s
+   9   1.31243407e+13 -7.35483693e+15  2.72e+06 3.49e-10  1.10e+09  2449s
+  10   1.00128753e+13 -5.41387379e+15  2.02e+06 4.66e-10  8.10e+08  2451s
+  11   6.21913394e+12 -3.86864661e+15  1.21e+06 6.98e-10  5.40e+08  2453s
+  12   5.24076133e+12 -3.41690621e+15  9.64e+05 4.66e-10  4.65e+08  2456s
+  13   4.80622797e+12 -3.28639958e+15  8.59e+05 5.82e-10  4.39e+08  2469s
+  14   4.40766045e+12 -3.16536095e+15  7.63e+05 5.82e-10  4.15e+08  2483s
+  15   4.01508990e+12 -2.92398741e+15  6.70e+05 4.66e-10  3.79e+08  2492s
+  16   3.27143211e+12 -2.66891717e+15  4.98e+05 4.66e-10  3.32e+08  2503s
+  17   2.78071840e+12 -2.32776838e+15  3.85e+05 6.98e-10  2.84e+08  2516s
+  18   2.32485199e+12 -2.08134127e+15  2.84e+05 4.66e-10  2.46e+08  2533s
+  19   2.16917741e+12 -1.94859210e+15  2.51e+05 6.98e-10  2.29e+08  2552s
+  20   1.94216693e+12 -1.71944282e+15  2.04e+05 9.31e-10  2.00e+08  2571s
+  21   1.76198348e+12 -1.52257701e+15  1.69e+05 4.66e-10  1.75e+08  2594s
+  22   1.44260499e+12 -1.32644856e+15  1.11e+05 5.82e-10  1.48e+08  2621s
+  23   1.15108052e+12 -1.15677418e+15  6.50e+04 5.82e-10  1.25e+08  2653s
+  24   8.97145982e+11 -8.66086321e+14  2.92e+04 6.98e-10  9.18e+07  3001s
+  25   6.92256660e+11 -6.35539659e+14  9.35e+03 3.31e-09  6.62e+07  3467s
+  26   5.84573070e+11 -3.92292770e+14  3.77e+03 1.76e-08  4.06e+07  3926s
+  27   4.41089593e+11 -1.25637371e+14  5.54e+02 8.83e-09  1.30e+07  4389s
+  28   3.38445856e+11 -2.35578217e+13  5.85e+01 7.01e-09  2.45e+06  4851s
+  29   2.71786027e+11 -9.77755729e+12  6.35e+00 8.28e-09  1.03e+06  5313s
+  30   2.57692208e+11 -5.03488787e+12  1.65e+00 7.35e-09  5.43e+05  5792s
+  31   2.50468975e+11 -3.75823095e+12  9.62e-01 9.46e-09  4.11e+05  6266s
+  32   2.37058058e+11 -2.68927437e+12  4.98e-01 9.13e-09  3.00e+05  6737s
+  33   2.29054124e+11 -2.29649008e+12  3.81e-01 1.07e-08  2.59e+05  7184s
+  34   2.12973920e+11 -1.87498917e+12  2.42e-01 1.01e-08  2.14e+05  7648s
+  35   1.97058061e+11 -1.58064661e+12  1.73e-01 1.01e-08  1.82e+05  8112s
+  36   1.80417649e+11 -1.33831150e+12  1.29e-01 1.21e-08  1.56e+05  8565s
+  37   1.58137320e+11 -1.07783833e+12  9.32e-02 1.03e-08  1.27e+05  9040s
+
+Barrier performed 37 iterations in 9039.97 seconds (3947.28 work units)
+Time limit reached
+
+
+
+Root relaxation: time limit, 0 iterations, 8790.57 seconds (1689.58 work units)
+
+Explored 1 nodes (0 simplex iterations) in 9043.20 seconds (1756.51 work units)
+Thread count was 8 (of 40 available processors)
+
+Solution count 0
+
+Time limit reached
+Best objective -, best bound 1.480325800000e+07, gap -

@@ -30,7 +30,7 @@ def render_js(data):
 def main(root=ROOT):
     data = json.loads((root / "data/instances.json").read_text(encoding="utf-8"))
     (root / "data/instances.csv").write_text(render_csv(data["instances"]), encoding="utf-8", newline="")
-    (root / "assets/js/data.js").write_text(render_js(data), encoding="utf-8")
+    (root / "assets/js/data.js").write_text(render_js(data), encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
