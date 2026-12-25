@@ -133,7 +133,7 @@
             <h3>TimPassLib</h3>
             <p>周期运行图与客流路径一体化优化。路网包括汉堡 S-Bahn、瑞士长途铁路网、LinTim 的区域、长途和地铁网络，以及加入客流需求的 PESPlib 16 个铁路实例。</p>
             <ul class="facts">
-              <li>收录的 21 个数据集均未证明最优，差距在 0.1% 到 3.1% 之间。</li>
+              <li>收录的 21 个数据集均未证明最优。Gurobi 实验得到 12 份通过校验的运行图。</li>
               <li>Python 验证程序可检查运行图并计算最优客流路径。</li>
             </ul>
             <a class="more" href="instances/index.html#TimPassLib">在实例目录中查看 21 个数据集 →</a>
@@ -170,7 +170,7 @@
         <div class="sec-num">03</div>
         <div>
           <h2 id="g-h">差距在哪里</h2>
-          <p>收录的 PESPlib 实例距下界还有 30% 到 50%。TimPassLib 收录的 21 个数据集差距在 0.1% 到 3.1% 之间。DISPLIB 还有 38 个实例的上下界存在差距。</p>
+          <p>收录的 PESPlib 实例距下界还有 30% 到 50%。图中展示 TimPassLib 的 12 个通过校验的案例的差距。DISPLIB 还有 38 个实例的上下界存在差距。</p>
         </div>
       </div>
       <div class="sec-body">
@@ -178,7 +178,7 @@
           <div class="chart-top">
             <div>
               <h3>各实例的相对差距</h3>
-              <p>（已知最好解 − 最好下界）÷ |已知最好解| · 鼠标悬停可看数值</p>
+              <p>（上界 − 下界）÷ |上界| · 鼠标悬停可看数值</p>
             </div>
             <div class="controls">
               <div class="seg" role="group" aria-label="问题库">
@@ -195,7 +195,7 @@
           <div id="gap-table" class="table-box" hidden></div>
           <div class="legend" id="gap-legend"><span><i class="sw-rail"></i>铁路及铁路变体</span></div>
           <p class="source" data-src="PESPlib">来源：<a href="https://timpasslib.aalto.fi/pesplib.html">PESPlib 纪录表</a>，2026-11-11 读取。PESPlib 注明其下界未经验证。</p>
-          <p class="source" data-src="TimPassLib" hidden>来源：<a href="https://timpasslib.aalto.fi/solutions.html">TimPassLib 解页面</a>，2026-11-11 读取。下界来自问题库作者的路径松弛。</p>
+          <p class="source" data-src="TimPassLib" hidden>TimPassLib 差距采用同一次实验的校验目标值和 Gurobi 下界。<a href="../evidence/TimPassLib/results.csv">下载全部 21 个案例的实验结果</a>。</p>
         </div>
       </div>
     </section>

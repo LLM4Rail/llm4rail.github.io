@@ -28,7 +28,7 @@
       count: function (n, t) { return n + " of " + t + " instances"; },
       none: "No instance matches these filters.",
       th: ["Instance", "Library / set", "Set", "Size", "Best known", "Best lower bound", "Gap", "Status", "Record", "LLM4Rail"],
-      tip: { best: "Best known", bound: "Best lower bound", gap: "Gap", record: "Record" },
+      tip: { best: "Best known", bound: "Best lower bound", verifiedObjective: "Verified objective", gurobiBound: "Gurobi lower bound", gap: "Gap", record: "Record" },
       chartGroups: { PESPlib: ["railway", "railway-variant"], TimPassLib: ["tpl-network", "tpl-pesplib"] }
     },
     zh: {
@@ -57,7 +57,7 @@
       count: function (n, t) { return "共 " + t + " 个实例，显示 " + n + " 个"; },
       none: "没有符合筛选条件的实例。",
       th: ["实例", "问题库 / 集合", "集合", "规模", "已知最好解", "最好下界", "差距", "状态", "纪录来源", "LLM4Rail"],
-      tip: { best: "已知最好解", bound: "最好下界", gap: "差距", record: "纪录来源" },
+      tip: { best: "已知最好解", bound: "最好下界", verifiedObjective: "校验目标值", gurobiBound: "Gurobi 下界", gap: "差距", record: "纪录来源" },
       chartGroups: { PESPlib: ["railway", "railway-variant"], TimPassLib: ["tpl-network", "tpl-pesplib"] }
     }
   };

@@ -404,7 +404,9 @@
    "tokens": 0,
    "skill": "none",
    "library_record": "not_submitted",
-   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/Hamburg"
+   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/Hamburg",
+   "gurobi_lower_bound": 140472414.0101,
+   "verified_gap": 0.00256481
   },
   {
    "instance": "Schweiz_Fernverkehr",
@@ -439,7 +441,9 @@
    "tokens": 0,
    "skill": "none",
    "library_record": "not_submitted",
-   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/Schweiz_Fernverkehr"
+   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/Schweiz_Fernverkehr",
+   "gurobi_lower_bound": 60084289,
+   "verified_gap": 0.07774742
   },
   {
    "instance": "regional",
@@ -474,7 +478,9 @@
    "tokens": 0,
    "skill": "none",
    "library_record": "not_submitted",
-   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/regional"
+   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/regional",
+   "gurobi_lower_bound": 1804642,
+   "verified_gap": 0.2505792
   },
   {
    "instance": "long-distance",
@@ -509,7 +515,9 @@
    "tokens": 0,
    "skill": "none",
    "library_record": "not_submitted",
-   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/long-distance"
+   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/long-distance",
+   "gurobi_lower_bound": 64906980,
+   "verified_gap": 0.08147196
   },
   {
    "instance": "metro",
@@ -544,7 +552,9 @@
    "tokens": 0,
    "skill": "none",
    "library_record": "not_submitted",
-   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/metro"
+   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/metro",
+   "gurobi_lower_bound": 11978129,
+   "verified_gap": 0.28778765
   },
   {
    "instance": "R1L1",
@@ -579,7 +589,9 @@
    "tokens": 0,
    "skill": "none",
    "library_record": "not_submitted",
-   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/R1L1"
+   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/R1L1",
+   "gurobi_lower_bound": 522575407,
+   "verified_gap": 0.07870435
   },
   {
    "instance": "R1L2",
@@ -614,7 +626,9 @@
    "tokens": 0,
    "skill": "none",
    "library_record": "not_submitted",
-   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/R1L2"
+   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/R1L2",
+   "gurobi_lower_bound": 522212362,
+   "verified_gap": 0.07899779
   },
   {
    "instance": "R1L3",
@@ -649,7 +663,9 @@
    "tokens": 0,
    "skill": "none",
    "library_record": "not_submitted",
-   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/R1L3"
+   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/R1L3",
+   "gurobi_lower_bound": 522199838,
+   "verified_gap": 0.0789646
   },
   {
    "instance": "R1L4",
@@ -684,7 +700,9 @@
    "tokens": 0,
    "skill": "none",
    "library_record": "not_submitted",
-   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/R1L4"
+   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/R1L4",
+   "gurobi_lower_bound": 520799059,
+   "verified_gap": 0.06382141
   },
   {
    "instance": "R2L1",
@@ -719,7 +737,9 @@
    "tokens": 0,
    "skill": "none",
    "library_record": "not_submitted",
-   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/R2L1"
+   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/R2L1",
+   "gurobi_lower_bound": 650575045,
+   "verified_gap": 0.08819635
   },
   {
    "instance": "R2L2",
@@ -774,7 +794,9 @@
    "tokens": 0,
    "skill": "none",
    "library_record": "not_submitted",
-   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/R2L3"
+   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/R2L3",
+   "gurobi_lower_bound": 649767761,
+   "verified_gap": 0.08276399
   },
   {
    "instance": "R2L4",
@@ -929,7 +951,9 @@
    "tokens": 0,
    "skill": "none",
    "library_record": "not_submitted",
-   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/R4L2"
+   "evidence_url": "https://github.com/LLM4Rail/llm4rail.github.io/tree/main/evidence/TimPassLib/R4L2",
+   "gurobi_lower_bound": 724254447,
+   "verified_gap": 0.0778512
   },
   {
    "instance": "R4L3",

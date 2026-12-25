@@ -98,6 +98,17 @@ class ValidateResultsTest(unittest.TestCase):
         rep = self.run_validator()
         self.assertEqual(rep.errors, [])
 
+    def test_verified_gap_uses_the_verified_objective_and_run_lower_bound(self):
+        row = self.rows["R1L1"]
+        primal = row["best_known"] - 1000
+        row = good_result(row, primal=primal)
+        row.update(gurobi_lower_bound=primal - 1000, verified_gap=round(1000 / primal, 8))
+        self.replace(row)
+        self.assertEqual(self.run_validator().errors, [])
+        row["verified_gap"] = 0.25
+        self.replace(row)
+        self.assertError(self.run_validator(), "verified_gap 0.25 should be")
+
     def test_wrong_gain_is_caught(self):
         row = self.rows["R1L1"]
         r = good_result(row, primal=row["best_known"] - 1000)
