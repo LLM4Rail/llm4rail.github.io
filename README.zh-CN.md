@@ -59,6 +59,6 @@ TimPassLib 通过验解的实验结果另含 `gurobi_lower_bound` 和 `verified_
 - PESPlib 记录表:https://timpasslib.aalto.fi/pesplib.html(读取于 2026-11-11)
   - 活动数（`n2`）取自 set-01 的实例文件。记录表列出的数目更多：15 个实例多 1 个，R4L2 多 20 个（2026-11-16 核对）；事件数一致。
 - MIPLIB 2017 Easy、Hard 标签及第 37 版解文件：https://miplib.zib.de/download.html
-- TimPassLib 解页面:https://timpasslib.aalto.fi/solutions.html(读取于 2026-11-11)
+- TimPassLib 解页面:https://timpasslib.aalto.fi/solutions.html(读取于 2026-12-27)
 - DISPLIB:https://displib.github.io/(仓库 github.com/displib/displib.github.io,最后更新 2025-09-18)
 - DISPLIB 论文结果见 [Fuchs 等附录 B](https://doi.org/10.1016/j.jrtpm.2026.100600)和 [Stärk 等附录 A](https://doi.org/10.4230/OASIcs.ATMOS.2026.6)

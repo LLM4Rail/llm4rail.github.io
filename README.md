@@ -59,6 +59,6 @@ A project result (`llm4rail` other than `pending`) also carries `llm4rail_primal
 - PESPlib records table: https://timpasslib.aalto.fi/pesplib.html (read 2026-11-11)
   - Activity counts (`n2`) are taken from the instance files in set-01. The records table lists more: one more for 15 instances and twenty more for R4L2 (checked 2026-11-16). Event counts agree.
 - MIPLIB 2017 Easy and Hard tags and solution file v37: https://miplib.zib.de/download.html
-- TimPassLib solutions page: https://timpasslib.aalto.fi/solutions.html (read 2026-11-11)
+- TimPassLib solutions page: https://timpasslib.aalto.fi/solutions.html (read 2026-12-27)
 - DISPLIB: https://displib.github.io/ (repository github.com/displib/displib.github.io, last updated 2025-09-18)
 - DISPLIB paper results: [Fuchs et al., Appendix B](https://doi.org/10.1016/j.jrtpm.2026.100600) and [Stärk et al., Appendix A](https://doi.org/10.4230/OASIcs.ATMOS.2026.6)
