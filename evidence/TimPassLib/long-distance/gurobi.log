@@ -1,0 +1,214 @@
+
+Gurobi 14.0.0 (linux64, Python) logging started Thu Dec 24 11:23:15 2026
+
+Set parameter LogToConsole to value 0
+Set parameter TimeLimit to value 9000
+Set parameter MIPGap to value 0
+Set parameter MIPGapAbs to value 0
+Set parameter LogFile to value "./logs/run.NtITXeO3/long-distance.gurobi.log"
+Set parameter Threads to value 8
+Read LP format model from file ./models/long-distance/model.lp
+Reading time = 7.38 seconds
+passenger_cost: 940860 rows, 3794069 columns, 11539718 nonzeros
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  9000
+MIPGap  0
+MIPGapAbs  0
+LogToConsole  0
+Threads  8
+
+Optimize a model with 940860 rows, 3794069 columns and 11539718 nonzeros (Min)
+Model fingerprint: 0x29001923
+Model has 88410 linear objective coefficients
+Variable types: 3702859 continuous, 91210 integer (73452 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+05]
+  Objective range  [1e+00, 2e+02]
+  Bounds range     [1e+00, 4e+05]
+  RHS range        [1e+00, 4e+05]
+
+Presolve removed 88531 rows and 95432 columns (presolve time = 5s)...
+Presolve removed 97895 rows and 109333 columns (presolve time = 11s)...
+Presolve removed 97905 rows and 109343 columns (presolve time = 15s)...
+Presolve removed 167078 rows and 178516 columns (presolve time = 21s)...
+Presolve removed 167078 rows and 178516 columns (presolve time = 25s)...
+Presolve removed 167078 rows and 178536 columns (presolve time = 31s)...
+Presolve removed 167078 rows and 178536 columns (presolve time = 35s)...
+Presolve removed 174411 rows and 185869 columns (presolve time = 40s)...
+Presolve removed 174411 rows and 185951 columns (presolve time = 45s)...
+Presolve removed 175477 rows and 188046 columns (presolve time = 50s)...
+Presolve removed 175645 rows and 188221 columns (presolve time = 55s)...
+Presolve removed 175645 rows and 188221 columns (presolve time = 60s)...
+Presolve removed 322549 rows and 188221 columns (presolve time = 65s)...
+Presolve removed 322849 rows and 188643 columns (presolve time = 70s)...
+Presolve removed 322849 rows and 188679 columns (presolve time = 77s)...
+Presolve removed 322849 rows and 188681 columns
+Presolve time: 78.37s
+Presolved: 618011 rows, 3605388 columns, 10854004 nonzeros
+Variable types: 3514526 continuous, 90862 integer (76053 binary)
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Root barrier log...
+
+Elapsed ordering time = 5s
+Elapsed ordering time = 10s
+Elapsed ordering time = 15s
+Elapsed ordering time = 20s
+Elapsed ordering time = 25s
+Elapsed ordering time = 30s
+Elapsed ordering time = 35s
+Elapsed ordering time = 40s
+Elapsed ordering time = 45s
+Elapsed ordering time = 50s
+Elapsed ordering time = 55s
+Elapsed ordering time = 60s
+Elapsed ordering time = 65s
+Elapsed ordering time = 71s
+Elapsed ordering time = 75s
+Elapsed ordering time = 80s
+Elapsed ordering time = 85s
+Elapsed ordering time = 90s
+Elapsed ordering time = 95s
+Elapsed ordering time = 100s
+Elapsed ordering time = 105s
+Elapsed ordering time = 110s
+Elapsed ordering time = 115s
+Elapsed ordering time = 120s
+Elapsed ordering time = 125s
+Elapsed ordering time = 130s
+Elapsed ordering time = 135s
+Elapsed ordering time = 140s
+Elapsed ordering time = 145s
+Elapsed ordering time = 150s
+Elapsed ordering time = 155s
+Ordering time: 204.52s
+
+Barrier statistics:
+ AA' NZ     : 1.109e+07
+ Factor NZ  : 7.730e+08 (roughly 8.0 GB of memory)
+ Factor Ops : 6.690e+12 (roughly 100 seconds per iteration)
+ Threads    : 5
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   4.93310747e+13 -4.85730958e+15  4.71e+07 2.37e+03  2.50e+09   335s
+   1   2.27800283e+13 -2.66848428e+15  1.91e+07 9.22e+02  9.90e+08   336s
+   2   6.27219039e+12 -1.38939445e+15  5.06e+06 6.47e+02  3.28e+08   338s
+   3   1.67447047e+12 -4.44444771e+14  1.32e+06 1.46e+02  9.10e+07   339s
+   4   6.71037840e+11 -1.67113611e+14  5.84e+05 3.29e+00  3.27e+07   340s
+   5   5.74372989e+11 -1.49597505e+14  5.78e+05 3.01e+00  2.89e+07   342s
+   6   3.04696366e+11 -9.34128867e+13  2.07e+05 5.09e-11  1.62e+07   343s
+   7   1.55442970e+11 -6.81880967e+13  1.23e+05 4.37e-11  1.03e+07   345s
+   8   9.64122394e+10 -3.15500747e+13  7.06e+04 7.28e-11  4.61e+06   347s
+   9   6.83721832e+10 -2.13531185e+13  3.80e+04 1.02e-10  3.04e+06   350s
+  10   4.73869796e+10 -1.51440716e+13  1.44e+04 8.73e-11  2.11e+06   355s
+  11   4.28350813e+10 -1.39488695e+13  1.10e+04 2.92e-09  1.94e+06   416s
+  12   2.76240743e+10 -1.09605386e+13  8.41e+02 3.52e-09  1.51e+06   518s
+  13   2.04263444e+10 -2.19407829e+12  7.02e+01 2.21e-09  3.04e+05   623s
+  14   1.61375534e+10 -9.58343835e+11  1.12e+01 1.93e-09  1.34e+05   729s
+  15   1.46975779e+10 -8.00063292e+11  1.61e+00 1.84e-09  1.12e+05   835s
+  16   1.38990442e+10 -3.86586647e+11  1.44e-01 1.82e-09  5.49e+04   948s
+  17   1.28440950e+10 -2.30929401e+11  9.44e-03 1.86e-09  3.34e+04  1056s
+  18   1.19775710e+10 -1.70185053e+11  4.23e-03 1.89e-09  2.50e+04  1176s
+  19   1.01584386e+10 -1.01640004e+11  3.74e-04 1.83e-09  1.53e+04  1281s
+  20   8.45844264e+09 -6.94248177e+10  9.73e-05 1.69e-09  1.07e+04  1382s
+  21   6.71420855e+09 -5.45115788e+10  3.20e-05 1.96e-09  8.39e+03  1481s
+  22   4.52814211e+09 -4.02921539e+10  7.75e-06 1.82e-09  6.14e+03  1582s
+  23   2.43731982e+09 -2.52934266e+10  1.33e-06 2.05e-09  3.80e+03  1688s
+  24   1.17424076e+09 -1.57854469e+10  1.50e-07 2.01e-09  2.32e+03  1793s
+  25   2.53247336e+08 -1.39348159e+09  1.04e-09 1.96e-09  2.26e+02  1904s
+  26   9.68219356e+07 -2.10062644e+08  5.21e-10 1.85e-09  4.21e+01  2011s
+  27   7.82058349e+07 -1.00784208e+07  3.20e-10 2.23e-09  1.21e+01  2120s
+  28   7.07790912e+07  3.00648162e+07  2.98e-10 1.70e-09  5.58e+00  2220s
+  29   6.64884925e+07  5.47638825e+07  1.99e-10 1.79e-09  1.61e+00  2324s
+  30   6.52565174e+07  6.12985214e+07  2.84e-10 1.67e-09  5.43e-01  2421s
+  31   6.50990292e+07  6.26514817e+07  2.96e-10 2.22e-09  3.35e-01  2515s
+  32   6.49855857e+07  6.41462225e+07  2.91e-10 1.77e-09  1.15e-01  2607s
+  33   6.49260181e+07  6.48241524e+07  3.82e-10 1.92e-09  1.40e-02  2698s
+  34   6.49078885e+07  6.49021778e+07  2.26e-10 1.89e-09  7.83e-04  2788s
+  35   6.49069832e+07  6.49069553e+07  1.38e-10 1.58e-09  3.83e-06  2875s
+  36   6.49069800e+07  6.49069800e+07  6.99e-11 1.83e-09  3.83e-09  2962s
+
+Barrier solved model in 36 iterations and 2962.20 seconds (1221.35 work units)
+Optimal objective 6.49069800e+07
+
+
+Root crossover log...
+
+  438003 DPushes remaining with DInf 0.0000000e+00              2964s
+   36268 DPushes remaining with DInf 0.0000000e+00              2965s
+    1553 DPushes remaining with DInf 0.0000000e+00              2981s
+    1323 DPushes remaining with DInf 0.0000000e+00              2997s
+    1163 DPushes remaining with DInf 0.0000000e+00              3017s
+    1003 DPushes remaining with DInf 0.0000000e+00              3035s
+     863 DPushes remaining with DInf 0.0000000e+00              3056s
+     743 DPushes remaining with DInf 0.0000000e+00              3075s
+     643 DPushes remaining with DInf 0.0000000e+00              3097s
+     543 DPushes remaining with DInf 0.0000000e+00              3118s
+     453 DPushes remaining with DInf 0.0000000e+00              3139s
+     363 DPushes remaining with DInf 0.0000000e+00              3161s
+     283 DPushes remaining with DInf 0.0000000e+00              3184s
+     240 DPushes remaining with DInf 0.0000000e+00              3194s
+
+   93730 PPushes remaining with PInf 0.0000000e+00              3194s
+   30869 PPushes remaining with PInf 0.0000000e+00              3854s
+   17093 PPushes remaining with PInf 0.0000000e+00              4007s
+   16205 PPushes remaining with PInf 0.0000000e+00              4013s
+   15652 PPushes remaining with PInf 0.0000000e+00              4018s
+       0 PPushes remaining with PInf 0.0000000e+00              4019s
+
+  Push phase complete: Pinf 0.0000000e+00, Dinf 7.1713737e-09   4019s
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+  531496    6.4906980e+07   0.000000e+00   0.000000e+00   4019s
+Crossover time: 1056.41 seconds (130.09 work units)
+Waiting for other threads to finish...        4083s
+Waiting for other threads to finish...        4147s
+Waiting for other threads to finish...        4210s
+Waiting for other threads to finish...        4274s
+Waiting for other threads to finish...        4338s
+Waiting for other threads to finish...        4401s
+Waiting for other threads to finish...        4465s
+Waiting for other threads to finish...        4528s
+Waiting for other threads to finish...        4643s
+Waiting for other threads to finish...        4706s
+Waiting for other threads to finish...        4770s
+Waiting for other threads to finish...        4834s
+Waiting for other threads to finish...        4897s
+Waiting for other threads to finish...        4961s
+Waiting for other threads to finish...        5024s
+Waiting for other threads to finish...        5088s
+Waiting for other threads to finish...        5152s
+Waiting for other threads to finish...        5215s
+Waiting for other threads to finish...        5279s
+Waiting for other threads to finish...        5343s
+Waiting for other threads to finish...        5406s
+Concurrent spin time: 1426.97s (can be avoided by choosing Method=3)
+
+Solved with barrier
+  531496    6.4906980e+07   0.000000e+00   0.000000e+00   5449s
+
+Root relaxation: objective 6.490698e+07, 531496 iterations, 5360.32 seconds (1320.15 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 6.4907e+07    0 22759          - 6.4907e+07      -     - 9000s
+H    0     0                    1.788324e+08 6.4907e+07  63.7%     - 9000s
+
+Explored 1 nodes (623026 simplex iterations) in 9001.09 seconds (2295.30 work units)
+Thread count was 8 (of 40 available processors)
+
+Solution count 1: 1.78832e+08
+
+Time limit reached
+Best objective 1.788324440000e+08, best bound 6.490698000000e+07, gap 63.7051%

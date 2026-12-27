@@ -47,6 +47,7 @@ RESULT_FIELDS = [
     "llm4rail_primal", "llm4rail_dual", "primal_gain", "dual_gain", "primal_evidence",
     "dual_evidence", "baseline_date", "result_date", "model_sha256", "solution_sha256", "llm",
     "solver", "hardware", "wall_seconds", "tokens", "skill", "library_record", "evidence_url",
+    "gurobi_lower_bound", "verified_gap",
 ]
 LIBRARIES = {"PESPlib", "TimPassLib", "DISPLIB", "MIPLIB 2017"}
 SIZE_KINDS = {"ev_act", "tr_op", "var_con"}
@@ -145,6 +146,17 @@ def check_result(r, where, base, rep, today):
             return
     if primal is not None and dual is not None and dual > primal and not close(dual, primal):
         rep.error(where, f"llm4rail_dual {dual} exceeds llm4rail_primal {primal}")
+
+    bound, gap = r.get("gurobi_lower_bound"), r.get("verified_gap")
+    if bound is not None or gap is not None:
+        if not (is_number(primal) and is_number(bound) and is_number(gap)):
+            rep.error(where, "verified_gap requires a numeric gap, llm4rail_primal and gurobi_lower_bound")
+        elif bound > primal or (primal == 0 and bound != 0):
+            rep.error(where, "verified_gap requires a valid lower bound and a defined relative gap")
+        else:
+            expected = 0 if primal == bound else (primal - bound) / abs(primal)
+            if not close(gap, round(expected, 8), abs_=1e-10):
+                rep.error(where, f"verified_gap {gap} should be {expected:.8f}")
 
     # Disclosure, provenance, dates.
     for field in ("llm", "solver", "hardware", "skill"):

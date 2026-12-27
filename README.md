@@ -46,7 +46,9 @@ The validator checks the baseline fields (gap, status, bound order), every LLM4R
 - `library` and `instance` together identify a catalogue entry. A shared `family` marks confirmed related models, which count as separate entries.
 - `n1` and `n2` give the size in events and activities (`ev_act`), trains and operations (`tr_op`), or variables and constraints (`var_con`).
 - `record`, `source`, and `upper_evidence` describe `best_known`. `bound_record`, `bound_source`, and `bound_evidence` describe `best_bound`.
-- `gap` is the difference between the bounds divided by the absolute upper bound. Equal bounds give zero gap. Status codes are `open`, `optimal`, and `no_bound`. The table labels for sets, statuses, and evidence codes are in `assets/js/i18n.js`.
+- `gap` is the public baseline gap, the difference between the bounds divided by the absolute upper bound. Equal bounds give zero gap. Status codes are `open`, `optimal`, and `no_bound`. The table labels for sets, statuses, and evidence codes are in `assets/js/i18n.js`.
+
+TimPassLib experiment rows with a verified timetable also carry `gurobi_lower_bound` and `verified_gap`. The site displays this gap, based on `llm4rail_primal` and the same run's Gurobi lower bound.
 
 When a new result is verified, update the affected value and its evidence fields, then reconcile `gap`, `status`, and the totals in both languages. Set `llm4rail` and add its bilingual labels to `i18n.js` when publishing a project result.
 
