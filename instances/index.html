@@ -52,7 +52,7 @@
     <div class="wrap">
       <p class="kicker">Instance catalogue</p>
       <h1 id="cat-cap">Railway benchmark instances and their published records</h1>
-      <p>The catalogue tracks 166 model entries from four libraries, including variants. Each entry lists upper and lower bounds where available. TimPassLib shows the verified objective and Gurobi lower bound from the project run. For PESPlib, the LLM4Rail column links each verified objective to the supporting model and solution.</p>
+      <p>The catalogue tracks 166 model entries from four libraries, including variants. Each entry lists upper and lower bounds where available. TimPassLib shows the verified objective and Gurobi lower bound from the project run. PESPlib shows the Gurobi experiment results directly below the published bounds and gap.</p>
     </div>
   </section>
 
@@ -88,7 +88,7 @@
     <div class="callout">
       <h2>Notes on the data</h2>
       <p>All instances are minimisation problems. Relative gap is (upper bound − lower bound) ÷ |upper bound|, with zero gap when the bounds are equal. Size is events / activities for PESPlib and TimPassLib, trains / operations for DISPLIB, and variables / constraints for MIPLIB. The record column links to the source for each bound and describes the evidence on hover.</p>
-      <p><strong>PESPlib</strong>: <a href="https://timpasslib.aalto.fi/pesplib.html">records table</a>, read 2026-11-11. The library states that lower bounds are not verified.</p>
+      <p><strong>PESPlib</strong>: <a href="https://timpasslib.aalto.fi/pesplib.html">records table</a>, read 2026-11-11. The library states that its lower bounds are unverified. The Experiment line shows the objective from the official verifier, the numerical Gurobi lower bound from the same run, and the relative gap between them.</p>
       <p><strong>TimPassLib</strong>: <a href="https://timpasslib.aalto.fi/solutions.html">solutions page</a>, read 2026-11-11. The Upper bound, Lower bound and Gap columns show the project's verified objective, the Gurobi lower bound from the same run, and the gap between them. Cases without a verified timetable display dashes. The published records link to the library's results.</p>
       <p><strong>DISPLIB</strong>: we compare the <a href="https://displib.github.io/">DISPLIB 2025 competition records</a>, <a href="https://doi.org/10.1016/j.jrtpm.2026.100600">Fuchs et al. (Appendix B, Tables B.8–B.15)</a>, and <a href="https://doi.org/10.4230/OASIcs.ATMOS.2026.6">Stärk et al. (Appendix A, Tables 5–7)</a>. The official verifier confirms 98 of the selected upper bounds using competition solutions or the <a href="https://git.zib.de/api/v4/projects/lstaerk%2Ftdpnw-instances/repository/files/solutions%2Fdisplib_problems_solutions_2026-07-03.zip/raw?ref=HEAD">supplementary solutions from Stärk et al.</a>. The other 14 are Wabtec values reported by Fuchs et al. for which we found no public solution files to check.</p>
       <p>DISPLIB lower bounds come from the cited papers or the nonnegativity of the objective. We exclude reported values that conflict with verified solutions or proven optima. Fuchs et al. model resource precedence in continuous time, while the official verifier checks the order of events. The catalogue attributes the retained paper bounds to their authors. Individual lower-bound certificates have yet to be replayed for the catalogue. Table 3 of Trautsch et al. reports aggregate results and supplies no individual values.</p>
@@ -108,7 +108,7 @@
 </footer>
 
 <script src="../assets/js/data.js"></script>
-<script src="../assets/js/i18n.js"></script>
-<script src="../assets/js/instances.js"></script>
+<script src="../assets/js/i18n.js?v=pesplib-comparison"></script>
+<script src="../assets/js/instances.js?v=pesplib-comparison"></script>
 </body>
 </html>
