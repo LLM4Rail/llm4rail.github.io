@@ -52,24 +52,27 @@
       var u = r.size_kind ? T.size[r.size_kind] : null;
       var size = u ? "<span class='lib'>" + num(r.n1) + esc(u[0]) + "</span><span class='sub'>" + num(r.n2) + esc(u[1]) + "</span>" : "–";
       var isTimPassLib = r.library === "TimPassLib";
-      var upper = isTimPassLib ? r.llm4rail_primal : r.best_known;
-      var lower = isTimPassLib ? r.gurobi_lower_bound : r.best_bound;
       var verified = r.llm4rail_primal;
       var verifiedLink = verified == null ? "" : "<a href='" + esc(r.evidence_url) + "' title='" +
         esc(T.tip.verifiedObjective) + "'>" + num(verified) + "</a>";
-      var objective = isTimPassLib && verifiedLink ? verifiedLink : num(upper);
-      var lowerBound = num(lower, isTimPassLib ? 4 : 2);
-      var gapValue = isTimPassLib ? r.verified_gap : r.gap;
-      var gap = percent(gapValue, isTimPassLib ? 4 : gapValue < 0.1 ? 2 : 1);
-      var showComparison = r.library === "PESPlib" && (verified != null || r.llm4rail_dual != null);
+      var objective = num(r.best_known);
+      var lowerBound = num(r.best_bound);
+      var gap = percent(r.gap, r.gap < 0.1 ? 2 : 1);
+      var runBound = isTimPassLib ? r.gurobi_lower_bound : r.llm4rail_dual;
+      var showComparison = (isTimPassLib || r.library === "PESPlib") &&
+        (verified != null || runBound != null);
       if (showComparison) {
-        var dual = r.llm4rail_dual;
-        var experimentGap = verified == null || dual == null ? null :
-          verified === dual ? 0 : verified === 0 ? null : (verified - dual) / Math.abs(verified);
+        var experimentGap = isTimPassLib ? r.verified_gap : null;
+        if (!isTimPassLib && verified != null && runBound != null) {
+          if (verified === runBound) experimentGap = 0;
+          else if (verified !== 0) experimentGap = (verified - runBound) / Math.abs(verified);
+        }
         objective += experimentLine(verifiedLink || num(verified));
-        lowerBound += experimentLine(num(dual));
+        lowerBound += experimentLine(num(runBound, isTimPassLib ? 4 : 2));
         gap += experimentLine(percent(experimentGap, 4));
       }
+      var resultLabel = isTimPassLib && runBound != null && verified == null
+        ? T.noVerifiedTimetable : T.llm4rail[r.llm4rail];
       var sharedRecord = r.source === r.bound_source && r.record === r.bound_record && r.upper_evidence === r.bound_evidence;
       var records = recordLink(sharedRecord ? T.source.both : T.source.upper, r.record, r.source, r.upper_evidence);
       if (r.bound_source && !sharedRecord) {
@@ -84,8 +87,8 @@
         "<td class='num'>" + gap + "</td>" +
         "<td class='nw'><span class='status s-" + r.status + "'>" + esc(T.status[r.status]) + "</span></td>" +
         "<td class='rec'>" + records + "</td>" +
-        "<td>" + esc(T.llm4rail[r.llm4rail]) +
-          (isTimPassLib || showComparison || !verifiedLink ? "" : "<br>" + verifiedLink) + "</td>" +
+        "<td>" + esc(resultLabel) +
+          (showComparison || !verifiedLink ? "" : "<br>" + verifiedLink) + "</td>" +
         "</tr>";
     }).join("") || "<tr><td colspan='9'>" + T.none + "</td></tr>";
     count.textContent = T.count(rows.length, all.length);

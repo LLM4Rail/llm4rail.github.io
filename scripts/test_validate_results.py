@@ -109,6 +109,13 @@ class ValidateResultsTest(unittest.TestCase):
         self.replace(row)
         self.assertError(self.run_validator(), "verified_gap 0.25 should be")
 
+    def test_pending_timpasslib_can_report_a_solver_bound_without_a_gap(self):
+        row = next(r for r in self.data["instances"] if r["library"] == "TimPassLib")
+        row["gurobi_lower_bound"] = -41748888
+        self.assertEqual(self.run_validator().errors, [])
+        row["verified_gap"] = 0.5
+        self.assertError(self.run_validator(), "llm4rail is pending but result fields are set: verified_gap")
+
     def test_wrong_gain_is_caught(self):
         row = self.rows["R1L1"]
         r = good_result(row, primal=row["best_known"] - 1000)

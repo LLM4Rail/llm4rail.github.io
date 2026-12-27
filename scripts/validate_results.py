@@ -130,8 +130,15 @@ def check_baseline_row(r, where, rep):
 
 def check_result(r, where, base, rep, today):
     state = r.get("llm4rail")
-    present = [f for f in RESULT_FIELDS if r.get(f) is not None]
+    bound, gap = r.get("gurobi_lower_bound"), r.get("verified_gap")
+    if bound is not None and not is_number(bound):
+        rep.error(where, "gurobi_lower_bound must be a finite number")
+        return
     if state == "pending":
+        # TimPassLib runs can report a numerical bound before finding a timetable.
+        present = [f for f in RESULT_FIELDS if r.get(f) is not None]
+        if bound is not None and r["library"] == "TimPassLib":
+            present.remove("gurobi_lower_bound")
         if present:
             rep.error(where, f"llm4rail is pending but result fields are set: {', '.join(present)}")
         return
@@ -147,7 +154,6 @@ def check_result(r, where, base, rep, today):
     if primal is not None and dual is not None and dual > primal and not close(dual, primal):
         rep.error(where, f"llm4rail_dual {dual} exceeds llm4rail_primal {primal}")
 
-    bound, gap = r.get("gurobi_lower_bound"), r.get("verified_gap")
     if bound is not None or gap is not None:
         if not (is_number(primal) and is_number(bound) and is_number(gap)):
             rep.error(where, "verified_gap requires a numeric gap, llm4rail_primal and gurobi_lower_bound")

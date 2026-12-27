@@ -1083,7 +1083,8 @@
    "bound_record": "TimPassLib",
    "bound_source": "https://timpasslib.aalto.fi/solutions.html#R2L2",
    "bound_evidence": "routing_relaxation",
-   "family": "R2L2"
+   "family": "R2L2",
+   "gurobi_lower_bound": 650293220
   },
   {
    "instance": "R2L3",
@@ -1140,7 +1141,8 @@
    "bound_record": "TimPassLib",
    "bound_source": "https://timpasslib.aalto.fi/solutions.html#R2L4",
    "bound_evidence": "routing_relaxation",
-   "family": "R2L4"
+   "family": "R2L4",
+   "gurobi_lower_bound": 647184195
   },
   {
    "instance": "R3L1",
@@ -1160,7 +1162,8 @@
    "bound_record": "TimPassLib",
    "bound_source": "https://timpasslib.aalto.fi/solutions.html#R3L1",
    "bound_evidence": "routing_relaxation",
-   "family": "R3L1"
+   "family": "R3L1",
+   "gurobi_lower_bound": 665804283
   },
   {
    "instance": "R3L2",
@@ -1180,7 +1183,8 @@
    "bound_record": "TimPassLib",
    "bound_source": "https://timpasslib.aalto.fi/solutions.html#R3L2",
    "bound_evidence": "routing_relaxation",
-   "family": "R3L2"
+   "family": "R3L2",
+   "gurobi_lower_bound": 665719574
   },
   {
    "instance": "R3L3",
@@ -1200,7 +1204,8 @@
    "bound_record": "TimPassLib",
    "bound_source": "https://timpasslib.aalto.fi/solutions.html#R3L3",
    "bound_evidence": "routing_relaxation",
-   "family": "R3L3"
+   "family": "R3L3",
+   "gurobi_lower_bound": 665595680
   },
   {
    "instance": "R3L4",
@@ -1220,7 +1225,8 @@
    "bound_record": "TimPassLib",
    "bound_source": "https://timpasslib.aalto.fi/solutions.html#R3L4",
    "bound_evidence": "routing_relaxation",
-   "family": "R3L4"
+   "family": "R3L4",
+   "gurobi_lower_bound": -41748888
   },
   {
    "instance": "R4L1",
@@ -1240,7 +1246,8 @@
    "bound_record": "TimPassLib",
    "bound_source": "https://timpasslib.aalto.fi/solutions.html#R4L1",
    "bound_evidence": "routing_relaxation",
-   "family": "R4L1"
+   "family": "R4L1",
+   "gurobi_lower_bound": 723276168
   },
   {
    "instance": "R4L2",
@@ -1297,7 +1304,8 @@
    "bound_record": "TimPassLib",
    "bound_source": "https://timpasslib.aalto.fi/solutions.html#R4L3",
    "bound_evidence": "routing_relaxation",
-   "family": "R4L3"
+   "family": "R4L3",
+   "gurobi_lower_bound": 12828150
   },
   {
    "instance": "R4L4",
@@ -1317,7 +1325,8 @@
    "bound_record": "TimPassLib",
    "bound_source": "https://timpasslib.aalto.fi/solutions.html#R4L4",
    "bound_evidence": "routing_relaxation",
-   "family": "R4L4"
+   "family": "R4L4",
+   "gurobi_lower_bound": 14803258
   },
   {
    "instance": "smi_close_0",
