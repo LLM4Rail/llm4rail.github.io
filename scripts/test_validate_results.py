@@ -183,8 +183,7 @@ class ValidateResultsTest(unittest.TestCase):
     def test_missing_i18n_label_is_caught(self):
         row = self.rows["R1L1"]
         self.replace(good_result(row, primal=row["best_known"] - 1000))
-        rep = self.run_validator()  # setUp labels improved and resolved, not no_gain
-        self.assertEqual(rep.errors, [])
+        self.assertEqual(self.run_validator().errors, [])
         r = good_result(row, primal=row["best_known"] + 5, state="no_gain")
         self.replace(r)
         self.assertError(self.run_validator(), "has no label for no_gain")
