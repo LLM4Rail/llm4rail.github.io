@@ -1,0 +1,101 @@
+
+Gurobi 14.0.0 (linux64, Python) logging started Fri Dec 25 16:46:07 2026
+
+Set parameter SoftMemLimit to value 32
+Set parameter LogFile to value "result/solver/extend.log"
+Set parameter Threads to value 8
+Read MPS format model from file inputs/model.mps.gz
+Reading time = 0.02 seconds
+icir97_potential: 3314 rows, 2112 columns, 9942 nonzeros
+Set parameter MIPGap to value 0
+Set parameter MIPFocus to value 1
+Set parameter Threads to value 8
+Set parameter Seed to value 0
+Set parameter SoftMemLimit to value 32
+Set parameter TimeLimit to value 40
+Set parameter MIPGap to value 0
+Set parameter MIPFocus to value 1
+Set parameter Threads to value 8
+Set parameter Seed to value 0
+Set parameter SoftMemLimit to value 32
+Set parameter TimeLimit to value 39.774
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  39.774
+SoftMemLimit  32
+MIPGap  0
+MIPFocus  1
+Threads  8
+
+Optimize a model with 1882 rows, 817 columns and 4774 nonzeros (Min)
+Model fingerprint: 0x0fb61186
+Model has 115 linear objective coefficients and an objective constant of 6334
+Variable types: 312 continuous, 505 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 6e+01]
+  Objective range  [1e+00, 6e+00]
+  Bounds range     [1e+00, 8e+01]
+  RHS range        [1e+00, 6e+01]
+
+Warning: Completing partial solution with 505 unfixed non-continuous variables out of 505
+User MIP start produced solution with objective 6413 (0.02s)
+User MIP start produced solution with objective 6409 (0.02s)
+User MIP start produced solution with objective 6397 (0.03s)
+User MIP start produced solution with objective 6335 (0.06s)
+User MIP start produced solution with objective 6334 (0.07s)
+User MIP start produced solution with objective 6332 (0.20s)
+User MIP start produced solution with objective 6332 (0.27s)
+Loaded user MIP start with objective 6332
+
+Presolve removed 1235 rows and 538 columns
+Presolve time: 0.02s
+Presolved: 647 rows, 279 columns, 1478 nonzeros
+Variable types: 88 continuous, 191 integer (31 binary)
+
+Root relaxation: objective 6.324000e+03, 262 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 6324.00000    0   97 6332.00000 6324.00000  0.13%     -    0s
+     0     0 6324.00000    0   88 6332.00000 6324.00000  0.13%     -    0s
+     0     0 6325.26036    0   74 6332.00000 6325.26036  0.11%     -    0s
+     0     0 6326.06667    0   48 6332.00000 6326.06667  0.09%     -    0s
+     0     0 6326.06667    0   39 6332.00000 6326.06667  0.09%     -    0s
+     0     0 6326.06667    0   45 6332.00000 6326.06667  0.09%     -    0s
+     0     0 6329.06667    0   36 6332.00000 6329.06667  0.05%     -    0s
+     0     0 6329.06667    0   45 6332.00000 6329.06667  0.05%     -    0s
+     0     0 6330.00000    0   45 6332.00000 6330.00000  0.03%     -    0s
+     0     0 6330.00000    0   51 6332.00000 6330.00000  0.03%     -    0s
+     0     0 6330.00000    0   35 6332.00000 6330.00000  0.03%     -    0s
+     0     0 6330.00000    0   31 6332.00000 6330.00000  0.03%     -    0s
+     0     0 6330.00000    0   34 6332.00000 6330.00000  0.03%     -    0s
+     0     0 6330.00000    0   35 6332.00000 6330.00000  0.03%     -    0s
+     0     0 6330.00000    0   43 6332.00000 6330.00000  0.03%     -    0s
+     0     0 6330.00000    0   41 6332.00000 6330.00000  0.03%     -    0s
+     0     0 6332.00000    0   42 6332.00000 6332.00000  0.00%     -    0s
+
+Cutting planes:
+  Learned: 41
+  Gomory: 15
+  Cover: 4
+  Implied bound: 48
+  Clique: 2
+  MIR: 72
+  StrongCG: 2
+  Flow cover: 2
+  Relax-and-lift: 5
+
+Explored 1 nodes (700 simplex iterations) in 0.39 seconds (0.07 work units)
+Thread count was 8 (of 40 available processors)
+
+Solution count 7: 6332 6332 6334 ... 6413
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 6.332000000000e+03, best bound 6.332000000000e+03, gap 0.0000%
+
+User-callback calls 1040, time in user-callback 0.13 sec

@@ -1,0 +1,6 @@
+TimeLimit  220
+SoftMemLimit  32
+MIPGap  1e-08
+MIPFocus  1
+DisplayInterval  10
+Threads  8

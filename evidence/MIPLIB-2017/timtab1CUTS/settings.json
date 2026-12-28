@@ -1,0 +1,19 @@
+{
+  "instance": "timtab1CUTS",
+  "model_sha256": "574583b63c642756f5286016c28f9c29857c4e8993b8a62f463adb4562825d80",
+  "gurobi_version": [
+    14,
+    0,
+    0
+  ],
+  "variables": 397,
+  "constraints": 371,
+  "model_sense": 1,
+  "mip_starts": 0,
+  "threads": 8,
+  "seed": 0,
+  "time_limit": 9000.0,
+  "mip_gap": 0.0001,
+  "mip_gap_abs": 1e-10,
+  "rlimit_as_bytes": 34359738368
+}

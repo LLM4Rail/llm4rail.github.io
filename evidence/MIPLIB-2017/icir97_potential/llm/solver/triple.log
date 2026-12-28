@@ -1,0 +1,101 @@
+
+Gurobi 14.0.0 (linux64, Python) logging started Fri Dec 25 16:46:41 2026
+
+Set parameter SoftMemLimit to value 32
+Set parameter LogFile to value "result/solver/triple.log"
+Set parameter Threads to value 8
+Read MPS format model from file inputs/model.mps.gz
+Reading time = 0.02 seconds
+icir97_potential: 3314 rows, 2112 columns, 9942 nonzeros
+Set parameter MIPGap to value 0
+Set parameter MIPFocus to value 2
+Set parameter IntFeasTol to value 1e-08
+Set parameter FeasibilityTol to value 1e-08
+Set parameter Threads to value 8
+Set parameter Seed to value 0
+Set parameter SoftMemLimit to value 32
+Set parameter TimeLimit to value 180
+Set parameter MIPGap to value 0
+Set parameter MIPFocus to value 2
+Set parameter IntFeasTol to value 1e-08
+Set parameter FeasibilityTol to value 1e-08
+Set parameter Threads to value 8
+Set parameter Seed to value 0
+Set parameter SoftMemLimit to value 32
+Set parameter TimeLimit to value 1.7976299999999998e+02
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  1.7976299999999998e+02
+SoftMemLimit  32
+FeasibilityTol  1e-08
+IntFeasTol  1e-08
+MIPGap  0
+MIPFocus  2
+Threads  8
+
+Optimize a model with 1244 rows, 491 columns and 3016 nonzeros (Min)
+Model fingerprint: 0xa12cc653
+Model has 85 linear objective coefficients and an objective constant of 101
+Variable types: 227 continuous, 264 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 6e+01]
+  Objective range  [1e+00, 6e+00]
+  Bounds range     [1e+00, 1e+02]
+  RHS range        [1e+00, 6e+01]
+
+Loaded user MIP start with objective 101
+
+Presolve removed 83 rows and 12 columns
+Presolve time: 0.01s
+Presolved: 1161 rows, 479 columns, 2921 nonzeros
+Variable types: 215 continuous, 264 integer (33 binary)
+Root relaxation presolve removed 657 rows and 144 columns
+Root relaxation presolved: 504 rows, 704 columns, 1601 nonzeros
+
+
+Root relaxation: objective 2.733333e+01, 366 iterations, 0.01 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   27.33333    0  147  101.00000   27.33333  72.9%     -    0s
+     0     0   58.83252    0  140  101.00000   58.83252  41.7%     -    0s
+     0     0   61.40395    0  143  101.00000   61.40395  39.2%     -    0s
+     0     0   66.51298    0  140  101.00000   66.51298  34.1%     -    0s
+     0     0   67.51298    0  148  101.00000   67.51298  33.2%     -    0s
+     0     0   67.51298    0  150  101.00000   67.51298  33.2%     -    0s
+     0     0   74.05957    0   83  101.00000   74.05957  26.7%     -    0s
+     0     0   74.17292    0   80  101.00000   74.17292  26.6%     -    0s
+     0     0   74.17292    0   80  101.00000   74.17292  26.6%     -    0s
+     0     0   76.40602    0   88  101.00000   76.40602  24.4%     -    0s
+     0     0   76.48027    0   75  101.00000   76.48027  24.3%     -    0s
+     0     0   76.48027    0  120  101.00000   76.48027  24.3%     -    0s
+     0     0   76.55100    0  116  101.00000   76.55100  24.2%     -    0s
+     0     0   76.55100    0  114  101.00000   76.55100  24.2%     -    0s
+     0     1   76.55100    0  114  101.00000   76.55100  24.2%     -    0s
+H 6320  1608                     100.0000000   87.00000  13.0%  13.2    3s
+ 12104  3105   97.54435   51   44  100.00000   89.00000  11.0%  14.1    5s
+*13833  2772              61      98.0000000   89.99152  8.17%  14.4    5s
+ 27930  2723     cutoff   58        98.00000   93.91292  4.17%  15.7   10s
+
+Cutting planes:
+  Learned: 17
+  Gomory: 336
+  Lift-and-project: 22
+  Implied bound: 28
+  MIR: 544
+  StrongCG: 12
+  Flow cover: 21
+  Inf proof: 116
+
+Explored 35047 nodes (574759 simplex iterations) in 11.51 seconds (4.60 work units)
+Thread count was 8 (of 40 available processors)
+
+Solution count 4: 98 98 100 101 
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 9.800000000000e+01, best bound 9.800000000000e+01, gap 0.0000%

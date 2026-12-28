@@ -1,0 +1,11 @@
+{
+  "status": 2,
+  "solver_seconds": 58.38492488861084,
+  "wall_seconds_including_read": 58.4718996649608,
+  "solutions": 10,
+  "nodes": 301586.0,
+  "objective": 71820.0,
+  "dual_bound": 71820.0,
+  "gap": 0.0,
+  "max_rss_kib": 309812
+}

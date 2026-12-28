@@ -1,0 +1,2253 @@
+
+Gurobi 14.0.0 (linux64, Python) logging started Fri Dec 25 17:03:52 2026
+
+Set parameter SoftMemLimit to value 32
+Set parameter LogFile to value "solver/cert.log"
+Set parameter Threads to value 8
+Set parameter Method to value 1
+Set parameter Presolve to value 0
+Set parameter OptimalityTol to value 1e-09
+Set parameter FeasibilityTol to value 1e-09
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2401 rows, 3234 columns and 53988 nonzeros (Max)
+Model fingerprint: 0x4587b606
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    1.5451674e+34   5.014500e+34   1.545167e+04      0s
+    1465    7.9821237e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 1465 iterations and 0.07 seconds (0.02 work units)
+Optimal objective  7.982123717e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2496 rows, 3234 columns and 56604 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.9821237e+02   2.559861e+01   0.000000e+00      0s
+     385    7.8732510e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 385 iterations and 0.03 seconds (0.01 work units)
+Optimal objective  7.873250991e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2531 rows, 3234 columns and 57770 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8732510e+02   8.108542e+00   0.000000e+00      0s
+      96    7.8588762e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 96 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.858876247e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2546 rows, 3234 columns and 58455 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8588762e+02   3.270833e+00   0.000000e+00      0s
+      76    7.8484850e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 76 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.848485016e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2560 rows, 3234 columns and 58998 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8484850e+02   2.916667e+00   0.000000e+00      0s
+      92    7.8382196e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 92 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.838219631e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2566 rows, 3234 columns and 59254 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8382196e+02   1.060847e+00   0.000000e+00      0s
+      20    7.8373255e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 20 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.837325473e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2575 rows, 3234 columns and 59597 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8373255e+02   6.644880e-01   0.000000e+00      0s
+       9    7.8367187e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 9 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.836718665e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2576 rows, 3234 columns and 59673 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8367187e+02   1.428571e-01   0.000000e+00      0s
+       9    7.8364203e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 9 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.836420286e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2577 rows, 3234 columns and 59748 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8364203e+02   8.823529e-02   0.000000e+00      0s
+       1    7.8364115e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 1 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.836411462e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2578 rows, 3234 columns and 59822 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8364115e+02   5.882353e-02   0.000000e+00      0s
+       1    7.8364056e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 1 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.836405580e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2578 rows, 3234 columns and 59822 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8364056e+02   1.588235e+00   0.000000e+00      0s
+       3    7.8353807e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 3 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.835380676e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2578 rows, 3234 columns and 59822 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8353807e+02   3.450000e+00   0.000000e+00      0s
+      64    7.8123208e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 64 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.812320821e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2578 rows, 3234 columns and 59822 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8123208e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 0 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.812320821e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2578 rows, 3234 columns and 59822 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8123208e+02   3.500000e+00   0.000000e+00      0s
+       2    7.7998960e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 2 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.799895962e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2578 rows, 3234 columns and 59822 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    2.6349721e+30   1.270000e+32   2.634972e+00      0s
+      36    7.8029957e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 36 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.802995746e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2578 rows, 3234 columns and 59822 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    2.0019705e+31   8.120000e+32   2.001971e+01      0s
+     399    7.8353407e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 399 iterations and 0.03 seconds (0.01 work units)
+Optimal objective  7.835340662e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2578 rows, 3234 columns and 59822 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8353407e+02   3.450000e+00   0.000000e+00      0s
+      24    7.8122208e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 24 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.812220788e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2578 rows, 3234 columns and 59822 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8122208e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 0 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.812220788e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2578 rows, 3234 columns and 59822 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8122208e+02   3.500000e+00   0.000000e+00      0s
+       5    7.7997959e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 5 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.799795929e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2578 rows, 3234 columns and 59822 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    2.5799763e+30   5.200000e+31   2.579976e+00      0s
+      29    7.8028957e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 29 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.802895713e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2578 rows, 3234 columns and 59822 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    2.6659817e+31   3.070000e+32   2.665982e+01      0s
+     240    7.8350607e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 240 iterations and 0.02 seconds (0.01 work units)
+Optimal objective  7.835060660e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2580 rows, 3234 columns and 59861 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8350607e+02   2.000000e-01   0.000000e+00      0s
+       1    7.8350507e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 1 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.835050661e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2584 rows, 3234 columns and 59943 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8350507e+02   2.000000e-01   0.000000e+00      0s
+       4    7.8350407e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 4 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.835040662e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2584 rows, 3234 columns and 59943 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8350407e+02   3.550000e+00   0.000000e+00      0s
+      52    7.8114708e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 52 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.811470788e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2584 rows, 3234 columns and 59943 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8114708e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 0 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.811470788e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2584 rows, 3234 columns and 59943 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8114708e+02   3.500000e+00   0.000000e+00      0s
+       7    7.7990459e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 7 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.799045929e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2584 rows, 3234 columns and 59943 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    2.5799763e+30   5.200000e+31   2.579976e+00      0s
+      28    7.8021457e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 28 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.802145713e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2584 rows, 3234 columns and 59943 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    4.1229871e+31   8.380000e+32   4.122987e+01      0s
+     241    7.8348457e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 241 iterations and 0.02 seconds (0.01 work units)
+Optimal objective  7.834845688e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2588 rows, 3234 columns and 60021 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8348457e+02   3.500000e-01   0.000000e+00      0s
+       3    7.8348407e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 3 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.834840676e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2588 rows, 3234 columns and 60021 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8348407e+02   3.550000e+00   0.000000e+00      0s
+      54    7.8109708e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 54 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.810970821e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2588 rows, 3234 columns and 60021 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8109708e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 0 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.810970821e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2588 rows, 3234 columns and 60021 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8109708e+02   3.500000e+00   0.000000e+00      0s
+       6    7.7985460e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 6 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.798545962e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2588 rows, 3234 columns and 60021 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    2.5799763e+30   5.200000e+31   2.579976e+00      0s
+      31    7.8016457e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 31 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.801645746e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2588 rows, 3234 columns and 60021 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    4.8805018e+31   9.065000e+32   4.880502e+01      0s
+     313    7.8347007e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 313 iterations and 0.03 seconds (0.01 work units)
+Optimal objective  7.834700650e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2588 rows, 3234 columns and 60021 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8347007e+02   3.550000e+00   0.000000e+00      0s
+      23    7.8106208e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 23 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.810620758e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2588 rows, 3234 columns and 60021 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8106208e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 0 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.810620758e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2588 rows, 3234 columns and 60021 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8106208e+02   3.500000e+00   0.000000e+00      0s
+      13    7.7981959e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 13 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.798195899e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2588 rows, 3234 columns and 60021 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    2.5799763e+30   5.100000e+31   2.579976e+00      0s
+      18    7.8012957e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 18 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.801295683e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2588 rows, 3234 columns and 60021 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    1.1934932e+31   2.680000e+32   1.193493e+01      0s
+     179    7.8340707e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 179 iterations and 0.02 seconds (0.01 work units)
+Optimal objective  7.834070669e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2590 rows, 3234 columns and 60083 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8340707e+02   6.875000e-01   0.000000e+00      0s
+      11    7.8253206e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 11 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.825320614e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2590 rows, 3234 columns and 60083 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8253206e+02   3.500000e+00   0.000000e+00      0s
+       7    7.8128958e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 7 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.812895755e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2590 rows, 3234 columns and 60083 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8128958e+02   2.500000e+00   0.000000e+00      0s
+       6    7.7977957e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 6 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.797795734e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2590 rows, 3234 columns and 60083 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    3.0200042e+30   4.100000e+31   3.020004e+00      0s
+      29    7.8128958e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 29 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.812895755e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2590 rows, 3234 columns and 60083 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8128958e+02   2.500000e+00   0.000000e+00      0s
+       8    7.7977957e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 8 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.797795734e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2590 rows, 3234 columns and 60083 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    3.0600009e+30   5.100000e+31   3.060001e+00      0s
+      14    7.8124958e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 14 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.812495770e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2590 rows, 3234 columns and 60083 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8124958e+02   2.500000e+00   0.000000e+00      0s
+       5    7.7969958e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 5 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.796995764e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2590 rows, 3234 columns and 60083 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    3.6150144e+30   1.090000e+32   3.615014e+00      0s
+      46    7.8117458e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 46 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.811745770e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2592 rows, 3234 columns and 60142 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8117458e+02   1.000000e+00   0.000000e+00      0s
+       3    7.8114958e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 3 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.811495785e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2592 rows, 3234 columns and 60142 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8114958e+02   2.500000e+00   0.000000e+00      0s
+      24    7.7421959e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 24 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.742195908e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2592 rows, 3234 columns and 60142 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    2.9922638e+31   4.071818e+32   2.992264e+01      0s
+     152    7.8007459e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 152 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.800745905e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2592 rows, 3234 columns and 60142 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    2.1286632e+31   5.136667e+32   2.128663e+01      0s
+      61    7.8159955e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 61 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.815995539e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2592 rows, 3234 columns and 60142 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8159955e+02   2.500000e+00   0.000000e+00      0s
+       4    7.8008955e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 4 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.800895518e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2592 rows, 3234 columns and 60142 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    3.0200042e+30   4.200000e+31   3.020004e+00      0s
+     171    7.8159955e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 171 iterations and 0.01 seconds (0.01 work units)
+Optimal objective  7.815995539e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2592 rows, 3234 columns and 60142 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8159955e+02   2.500000e+00   0.000000e+00      0s
+       2    7.8008955e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 2 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.800895518e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2592 rows, 3234 columns and 60142 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    3.0200042e+30   4.100000e+31   3.020004e+00      0s
+       7    7.8155956e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 7 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.815595554e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2592 rows, 3234 columns and 60142 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8155956e+02   2.500000e+00   0.000000e+00      0s
+       3    7.8000955e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 3 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.800095548e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2592 rows, 3234 columns and 60142 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    3.1000012e+30   3.900000e+31   3.100001e+00      0s
+       9    7.8145956e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 9 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.814595569e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2592 rows, 3234 columns and 60142 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8145956e+02   2.500000e+00   0.000000e+00      0s
+      33    7.7452957e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 33 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.745295692e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2592 rows, 3234 columns and 60142 nonzeros (Max)
+Model has 3042 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    3.0540619e+31   4.348333e+32   3.054062e+01      0s
+     149    7.8038457e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 149 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.803845689e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2592 rows, 3881 columns and 60789 nonzeros (Max)
+Model has 3689 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [9e-06, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    6.3990072e+31   9.700000e+31   6.399007e+01      0s
+      22   -1.8407707e+01   0.000000e+00   0.000000e+00      0s
+
+Solved in 22 iterations and 0.01 seconds (0.00 work units)
+Optimal objective -1.840770670e+01
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2592 rows, 3881 columns and 60789 nonzeros (Max)
+Model has 3689 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    3.6998883e+36   3.207500e+33   3.699888e+06      0s
+     217    7.8242493e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 217 iterations and 0.02 seconds (0.00 work units)
+Optimal objective  7.824249349e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2595 rows, 3881 columns and 60925 nonzeros (Max)
+Model has 3689 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8242493e+02   1.157143e+00   0.000000e+00      0s
+      43    7.8216204e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 43 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.821620430e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2598 rows, 3881 columns and 61070 nonzeros (Max)
+Model has 3689 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8216204e+02   4.444444e-01   0.000000e+00      0s
+       3    7.8213788e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 3 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.821378764e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2599 rows, 3881 columns and 61130 nonzeros (Max)
+Model has 3689 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8213788e+02   3.333333e-01   0.000000e+00      0s
+       1    7.8212954e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 1 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.821295421e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2600 rows, 3881 columns and 61189 nonzeros (Max)
+Model has 3689 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8212954e+02   3.333333e-01   0.000000e+00      0s
+      12    7.8193579e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 12 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.819357901e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2603 rows, 3881 columns and 61358 nonzeros (Max)
+Model has 3689 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8193579e+02   1.000000e+00   0.000000e+00      0s
+      18    7.8177955e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 18 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.817795466e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2605 rows, 3881 columns and 61464 nonzeros (Max)
+Model has 3689 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8177955e+02   3.333333e-01   0.000000e+00      0s
+      11    7.8174105e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 11 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.817410456e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2607 rows, 3881 columns and 61565 nonzeros (Max)
+Model has 3689 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8174105e+02   3.000000e-01   0.000000e+00      0s
+       5    7.8172510e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 5 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.817251012e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2608 rows, 3881 columns and 61639 nonzeros (Max)
+Model has 3689 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8172510e+02   2.222222e-01   0.000000e+00      0s
+      23    7.8158740e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 23 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.815874021e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2612 rows, 3881 columns and 61805 nonzeros (Max)
+Model has 3689 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8158740e+02   1.000000e+00   0.000000e+00      0s
+      20    7.8146395e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 20 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.814639458e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2616 rows, 3881 columns and 62048 nonzeros (Max)
+Model has 3689 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8146395e+02   2.800000e-01   0.000000e+00      0s
+       3    7.8146315e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 3 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.814631462e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2617 rows, 3881 columns and 62105 nonzeros (Max)
+Model has 3689 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8146315e+02   2.400000e-01   0.000000e+00      0s
+      15    7.8129955e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 15 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.812995490e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2617 rows, 3881 columns and 62105 nonzeros (Max)
+Model has 3689 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.8129955e+02   3.500000e+00   0.000000e+00      0s
+       7    7.8005706e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 7 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  7.800570631e+02
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Presolve  0
+Threads  8
+
+Optimize a model with 2617 rows, 3881 columns and 62105 nonzeros (Max)
+Model has 3689 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+05]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    2.5799763e+30   5.100000e+31   2.579976e+00      0s
+      36    7.8036704e+02   0.000000e+00   0.000000e+00      0s
+
+Solved in 36 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  7.803670415e+02

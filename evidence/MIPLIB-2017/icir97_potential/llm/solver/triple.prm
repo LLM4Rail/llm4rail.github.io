@@ -1,0 +1,7 @@
+TimeLimit  1.7976299999999998e+02
+SoftMemLimit  32
+FeasibilityTol  1e-08
+IntFeasTol  1e-08
+MIPGap  0
+MIPFocus  2
+Threads  8

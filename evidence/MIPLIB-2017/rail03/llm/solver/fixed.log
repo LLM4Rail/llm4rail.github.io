@@ -1,0 +1,48 @@
+
+Gurobi 14.0.0 (linux64, Python) logging started Fri Dec 25 17:06:59 2026
+
+Set parameter SoftMemLimit to value 32
+Set parameter LogFile to value "solver/fixed.log"
+Set parameter Threads to value 8
+Read MPS format model from file ../inputs/model.mps.gz
+Reading time = 1.38 seconds
+rail03: 253905 rows, 758775 columns, 1728451 nonzeros
+Set parameter FeasibilityTol to value 1e-09
+Set parameter IntFeasTol to value 1e-09
+Set parameter OptimalityTol to value 1e-09
+Set parameter MIPGap to value 0
+Set parameter TimeLimit to value 120
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  120
+SoftMemLimit  32
+FeasibilityTol  1e-09
+IntFeasTol  1e-09
+MIPGap  0
+OptimalityTol  1e-09
+Threads  8
+
+Optimize a model with 253905 rows, 758775 columns and 1728451 nonzeros (Min)
+Model fingerprint: 0xf5f18570
+Model has 78545 linear objective coefficients
+Variable types: 0 continuous, 758775 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 6e+01]
+  Objective range  [7e-07, 1e+01]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+
+Found heuristic solution: objective -867.0939654
+
+Explored 0 nodes (0 simplex iterations) in 0.21 seconds (0.10 work units)
+Thread count was 1 (of 40 available processors)
+
+Solution count 1: -867.094 
+No other solutions better than -867.094
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective -8.670939654444e+02, best bound -8.670939654445e+02, gap 0.0000%

@@ -1,0 +1,7 @@
+TimeLimit  120
+SoftMemLimit  32
+FeasibilityTol  1e-09
+IntFeasTol  1e-09
+MIPGap  0
+OptimalityTol  1e-09
+Threads  8

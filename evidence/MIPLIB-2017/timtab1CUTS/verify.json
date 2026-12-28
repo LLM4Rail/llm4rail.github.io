@@ -1,0 +1,14 @@
+{
+  "objective": 764771.99999978,
+  "max_integrality_violation": 0.0,
+  "max_bound_violation": 0.0,
+  "max_constraint_violation": 2.842170943040401e-14,
+  "instance": "timtab1CUTS",
+  "model_sha256": "574583b63c642756f5286016c28f9c29857c4e8993b8a62f463adb4562825d80",
+  "solution_sha256": "4f4f776005cf9a2faa4803158300c23a0c27b70279dc0d409f0de92970999303",
+  "tolerance": 1e-06,
+  "reported_objective": 764771.99999978,
+  "objective_difference": 0.0,
+  "objective_matches": true,
+  "feasible": true
+}

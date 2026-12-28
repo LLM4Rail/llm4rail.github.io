@@ -1,0 +1,49 @@
+9.16s Exact primal -867.093965444444423991437 ones 14224 violations 0
+11.09s Primary paths 17461 coupled arcs 62848
+14.65s Conditional transitions 4348
+15.15s Verified reductions Counter({'forced': 10501, 'edge': 10067, 'replace': 4173}) surviving paths 2787
+15.37s Checked clique and conditional inequalities 2362 inferred edges 6177
+15.67s Certificate verified Counter({'nodes': 49, 'prune': 22, 'split': 21, 'filter': 5, 'tie': 1}) best leaf bounds [7803670414, -184077067]
+{
+  "verifier": "rail03-independent-1.0",
+  "python": "3.12.14 (main, Aug 14 2026, 15:34:45) [Clang 22.1.3 ]",
+  "sha256_uncompressed": "ecc8dbdbbbbe38f6a9d8189cd6861b83e92058bdfebf70c85254d9cd992e3060",
+  "sha256_solution": "2734ebfeecd7f9953cf5cf8e681befe823e743b27d6ed7aea525607465dff059",
+  "exact": true,
+  "feasible": true,
+  "optimal": true,
+  "objective": "-867.093965444444423991437",
+  "objective_constant": 0,
+  "direction": "min",
+  "numerator": -867093965444444423991437,
+  "denominator": 1000000000000000000000,
+  "rows": 253905,
+  "columns": 758775,
+  "integer_columns": 758775,
+  "ones": 14224,
+  "tolerance": 0,
+  "max_row_violation": 0,
+  "row": "c1",
+  "max_bound_violation": 0,
+  "max_integrality_violation": 0,
+  "column": "x1",
+  "primary_paths": 17461,
+  "reductions": {
+    "forced": 10501,
+    "edge": 10067,
+    "replace": 4173,
+    "closure": 6177
+  },
+  "branch_proof": {
+    "nodes": 49,
+    "split": 21,
+    "filter": 5,
+    "prune": 22,
+    "tie": 1
+  },
+  "integer_profit_components": [
+    7803845689,
+    -184077067
+  ],
+  "elapsed_s": 15.666127898730338
+}

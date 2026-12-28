@@ -1,0 +1,4 @@
+{"event": "mip", "solver_seconds": 0.03423309326171875, "objective": null, "bound": 1394.0}
+{"event": "solution", "solver_seconds": 0.8394520282745361, "objective": 1434.0, "bound": 1418.0}
+{"event": "solution", "solver_seconds": 1.0850529670715332, "objective": 1420.0, "bound": 1418.0}
+{"event": "solution", "solver_seconds": 1.0876100063323975, "objective": 1418.0, "bound": 1418.0}
