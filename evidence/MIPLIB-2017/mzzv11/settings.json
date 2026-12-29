@@ -1,0 +1,19 @@
+{
+  "instance": "mzzv11",
+  "model_sha256": "589a65f16ca2dc15161586510e5be20fe6f8b2d8b141386268c9403a209b2371",
+  "gurobi_version": [
+    14,
+    0,
+    0
+  ],
+  "variables": 10240,
+  "constraints": 9499,
+  "model_sense": 1,
+  "mip_starts": 0,
+  "threads": 8,
+  "seed": 0,
+  "time_limit": 9000.0,
+  "mip_gap": 0.0001,
+  "mip_gap_abs": 1e-10,
+  "rlimit_as_bytes": 34359738368
+}

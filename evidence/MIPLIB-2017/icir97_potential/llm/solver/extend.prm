@@ -1,0 +1,5 @@
+TimeLimit  39.774
+SoftMemLimit  32
+MIPGap  0
+MIPFocus  1
+Threads  8

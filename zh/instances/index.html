@@ -52,7 +52,7 @@
     <div class="wrap">
       <p class="kicker">实例目录</p>
       <h1 id="cat-cap">铁路基准实例及其公开纪录</h1>
-      <p>目录收录四个问题库的 166 个模型条目。TimPassLib 的上界、下界和差距从上到下依次为公开纪录、纯求解器和大模型+求解器的结果。</p>
+      <p>目录收录四个问题库的 166 个模型条目。PESPlib、TimPassLib 和 MIPLIB 的上界、下界和差距第一行显示公开纪录，第二行显示纯求解器结果。21 个 TimPassLib 实例和 2 个 MIPLIB 实例的第三行显示大模型+求解器结果。</p>
     </div>
   </section>
 
@@ -83,6 +83,7 @@
       <a class="btn ghost" href="../../data/instances.json" download>下载 JSON</a>
       <a class="btn ghost" href="../../evidence/PESPlib/results.csv" download>下载 PESPlib Gurobi 结果</a>
       <a class="btn ghost" href="../../evidence/TimPassLib/results.csv" download>下载 TimPassLib Gurobi 基线</a>
+      <a class="btn ghost" href="../../evidence/MIPLIB-2017/results.csv" download>下载 MIPLIB 实验结果</a>
     </div>
 
     <div class="callout">
@@ -92,7 +93,7 @@
       <p>第一行采用 2026-12-29 核对的 <a href="https://timpasslib.aalto.fi/solutions.html">TimPassLib 公开纪录</a>。两组实验的上界均采用官方验解目标值。纯求解器行使用 Gurobi 下界，大模型+求解器行使用该次实验的最终全局下界，来源包括松弛模型和下界证书。缺少验解通过的运行图时，上界和差距显示为短横线。LLM4Rail 列显示实验上界减去公开上界的差值，负数表示改进。</p>
       <p><strong>DISPLIB</strong>：逐实例比较 <a href="https://displib.github.io/">DISPLIB 2025 竞赛记录</a>、<a href="https://doi.org/10.1016/j.jrtpm.2026.100600">Fuchs 等（附录 B，表 B.8–B.15）</a>和 <a href="https://doi.org/10.4230/OASIcs.ATMOS.2026.6">Stärk 等（附录 A，表 5–7）</a>。当前采用的 98 个上界已用竞赛解或 <a href="https://git.zib.de/api/v4/projects/lstaerk%2Ftdpnw-instances/repository/files/solutions%2Fdisplib_problems_solutions_2026-07-03.zip/raw?ref=HEAD">Stärk 等的补充解文件</a>经官方验证程序复核。另有 14 个 Wabtec 上界采用 Fuchs 等的论文值，尚缺可复核的公开解文件。</p>
       <p>DISPLIB 下界来自注明出处的论文或目标值非负性。目录排除了与已验证解或已证明最优值冲突的报告值。Fuchs 等的模型采用连续时间和资源先后关系，与官方验证程序按事件次序检查可行性的方式有差异。保留的论文下界按报告值引用，证书尚未由本站逐一重放。Trautsch 等的表 3 按组汇总，未用于更新单个实例。</p>
-      <p><strong>MIPLIB</strong> 的 <a href="https://miplib.zib.de/tag_easy.html">Easy</a> 和 <a href="https://miplib.zib.de/tag_hard.html">Hard</a> 是难度标签。上下界采用 <a href="https://miplib.zib.de/downloads/miplib2017-v37.solu">MIPLIB 2017 官方解文件第 37 版</a>标为最优的值。<a href="https://miplib.zib.de/instance_details_rail03.html">rail03</a> 详情页顶部目标值与第 37 版一致，其可下载解列表显示的是 −823.4828。</p>
+      <p><strong>MIPLIB</strong> 的 <a href="https://miplib.zib.de/tag_easy.html">Easy</a> 和 <a href="https://miplib.zib.de/tag_hard.html">Hard</a> 是难度标签。上下界采用 <a href="https://miplib.zib.de/downloads/miplib2017-v37.solu">MIPLIB 2017 官方解文件第 37 版</a>标为最优的值。<a href="https://miplib.zib.de/instance_details_rail03.html">rail03</a> 详情页顶部目标值与第 37 版一致，其可下载解列表显示的是 −823.4828。Gurobi 行列出 15 例冷启动结果。两例超时实例另列 LLM+Gurobi 无外部初始解的结果。每次实验限时 150 分钟。rail03 的下界通过精确证书复核（E1），icir97_potential 的下界来自松弛模型的数值求解（E3）。改进以公开纪录为参照。</p>
       <p>同源模型按目录条目分别计数，下载数据用 <code>family</code> 标记已确认的关系。PESPlib 和 TimPassLib 的 R1L1–R4L4 共享基础路网，TimPassLib 加入了客流路径与对应目标。PESPlib 的 R1L1v、R4L4v 为对应变体。MIPLIB 的 timtab1CUTS 在 timtab1 上增加约束，ic97、icir97 和 nh97 各有 potential 与 tension 版本，其中 icir97 两个模型的最优值分别为 6325 和 6375。</p>
       <p>DISPLIB 也包含同源变体。西门子实例分为设有追踪间隔的 <code>smi_headway</code> 和无此要求的 <code>smi_close</code>。挪威 Dovrebanen、奥斯陆地区及 Wabtec 实例包含同一路网下不同调度时间窗口的版本。112 个官方实例文件的内容各异，目录按文件逐条计数。见 <a href="https://displib.github.io/">DISPLIB 官方分组</a>。</p>
     </div>
@@ -107,8 +108,8 @@
   </div>
 </footer>
 
-<script src="../../assets/js/data.js?v=tim-20261229"></script>
+<script src="../../assets/js/data.js?v=miplib-20261229"></script>
 <script src="../../assets/js/i18n.js?v=tim-20261229"></script>
-<script src="../../assets/js/instances.js?v=tim-20261229"></script>
+<script src="../../assets/js/instances.js?v=miplib-20261229"></script>
 </body>
 </html>

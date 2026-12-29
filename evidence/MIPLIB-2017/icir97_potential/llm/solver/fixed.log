@@ -1,0 +1,48 @@
+
+Gurobi 14.0.0 (linux64, Python) logging started Fri Dec 25 16:47:09 2026
+
+Set parameter SoftMemLimit to value 32
+Set parameter LogFile to value "result/solver/fixed.log"
+Set parameter Threads to value 8
+Read MPS format model from file inputs/model.mps.gz
+Reading time = 0.02 seconds
+icir97_potential: 3314 rows, 2112 columns, 9942 nonzeros
+Set parameter FeasibilityTol to value 1e-09
+Set parameter OptimalityTol to value 1e-09
+Set parameter Method to value 1
+Set parameter Threads to value 8
+Set parameter Seed to value 0
+Set parameter SoftMemLimit to value 32
+Set parameter TimeLimit to value 45
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  45
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Threads  8
+
+Optimize a model with 3314 rows, 2112 columns and 9942 nonzeros (Min)
+Model fingerprint: 0x7d0ea479
+Model has 578 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 6e+01]
+  Objective range  [1e+00, 6e+01]
+  Bounds range     [1e+00, 6e+01]
+  RHS range        [1e+00, 1e+02]
+
+Presolve removed 2668 rows and 1821 columns
+Presolve time: 0.01s
+Presolved: 646 rows, 530 columns, 1531 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    5.3202030e+03   6.080157e+02   0.000000e+00      0s
+     335    6.3250000e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 335 iterations and 0.01 seconds (0.01 work units)
+Optimal objective  6.325000000e+03

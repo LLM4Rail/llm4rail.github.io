@@ -1,0 +1,85 @@
+
+Gurobi 14.0.0 (linux64, Python) logging started Fri Dec 25 17:02:07 2026
+
+Set parameter SoftMemLimit to value 32
+Set parameter LogFile to value "solver/residue.log"
+Set parameter Threads to value 8
+Set parameter MIPGap to value 0
+Set parameter MIPGapAbs to value 0
+Set parameter IntFeasTol to value 1e-09
+Set parameter FeasibilityTol to value 1e-09
+Set parameter OptimalityTol to value 1e-09
+Set parameter NumericFocus to value 1
+Set parameter DisplayInterval to value 10
+Set parameter TimeLimit to value 360
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  360
+SoftMemLimit  32
+FeasibilityTol  1e-09
+IntFeasTol  1e-09
+MIPGap  0
+MIPGapAbs  0
+OptimalityTol  1e-09
+DisplayInterval  10
+NumericFocus  1
+Threads  8
+
+Optimize a model with 3523 rows, 4541 columns and 129803 nonzeros (Max)
+Model fingerprint: 0x0132058a
+Model has 4541 linear objective coefficients
+Variable types: 0 continuous, 4541 integer (4541 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 9e+07]
+  Objective range  [9e+01, 6e+07]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 8e+09]
+Warning: Model contains large rhs
+
+Loaded user MIP start with objective -3.23577e+08
+
+Presolve removed 1121 rows and 160 columns
+Presolve time: 0.43s
+Presolved: 2402 rows, 4381 columns, 99800 nonzeros
+Variable types: 0 continuous, 4381 integer (4381 binary)
+
+Root relaxation: objective 3.557543e+09, 1971 iterations, 0.13 seconds (0.08 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 3.5575e+09    0  248 -3.236e+08 3.5575e+09  1199%     -    0s
+H    0     0                    -2.53377e+08 3.5575e+09  1504%     -    0s
+H    0     0                    -1.84077e+08 3.5575e+09  2033%     -    0s
+     0     0 3.1577e+09    0  238 -1.841e+08 3.1577e+09  1815%     -    1s
+     0     0 3.1454e+09    0  237 -1.841e+08 3.1454e+09  1809%     -    1s
+     0     0 2.2626e+09    0   87 -1.841e+08 2.2626e+09  1329%     -    1s
+     0     0 2.2302e+09    0   78 -1.841e+08 2.2302e+09  1312%     -    1s
+     0     0 2.2153e+09    0   80 -1.841e+08 2.2153e+09  1303%     -    1s
+     0     0 2.1952e+09    0   34 -1.841e+08 2.1952e+09  1293%     -    1s
+     0     0 2.1816e+09    0   30 -1.841e+08 2.1816e+09  1285%     -    1s
+     0     0 1.4337e+09    0   98 -1.841e+08 1.4337e+09   879%     -    2s
+     0     0 1.4337e+09    0  138 -1.841e+08 1.4337e+09   879%     -    2s
+     0     0     cutoff    0      -1.841e+08 -1.841e+08  0.00%     -    2s
+
+Cutting planes:
+  Gomory: 14
+  Clique: 25
+  Zero half: 69
+  RLT: 2
+  BQP: 1
+
+Explored 1 nodes (4823 simplex iterations) in 2.79 seconds (1.58 work units)
+Thread count was 8 (of 40 available processors)
+
+Solution count 3: -1.84077e+08 -2.53377e+08 -3.23577e+08 
+No other solutions better than -1.84077e+08
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective -1.840770670000e+08, best bound -1.840770670000e+08, gap -0.0000%
+
+User-callback calls 810, time in user-callback 0.06 sec

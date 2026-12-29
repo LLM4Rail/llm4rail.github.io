@@ -1,0 +1,19 @@
+{
+  "instance": "ic97_tension",
+  "model_sha256": "ef6446254400f2e61079fc0b6260c300a74d9cfaf017eddcdd126d2085ffc4d9",
+  "gurobi_version": [
+    14,
+    0,
+    0
+  ],
+  "variables": 703,
+  "constraints": 319,
+  "model_sense": 1,
+  "mip_starts": 0,
+  "threads": 8,
+  "seed": 0,
+  "time_limit": 9000.0,
+  "mip_gap": 0.0001,
+  "mip_gap_abs": 1e-10,
+  "rlimit_as_bytes": 34359738368
+}

@@ -1,0 +1,19 @@
+{
+  "instance": "mzzv42z",
+  "model_sha256": "a4673fa7217171672576f955d6a006eae706741bd1f35c56d5680d5f131a68ae",
+  "gurobi_version": [
+    14,
+    0,
+    0
+  ],
+  "variables": 11717,
+  "constraints": 10460,
+  "model_sense": 1,
+  "mip_starts": 0,
+  "threads": 8,
+  "seed": 0,
+  "time_limit": 9000.0,
+  "mip_gap": 0.0001,
+  "mip_gap_abs": 1e-10,
+  "rlimit_as_bytes": 34359738368
+}

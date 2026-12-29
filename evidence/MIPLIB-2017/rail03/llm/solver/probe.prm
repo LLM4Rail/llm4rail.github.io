@@ -1,0 +1,5 @@
+TimeLimit  330
+SoftMemLimit  32
+MIPFocus  1
+DisplayInterval  20
+Threads  8

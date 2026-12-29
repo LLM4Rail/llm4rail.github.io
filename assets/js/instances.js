@@ -14,8 +14,8 @@
   function percent(gap, digits) {
     return gap == null ? "–" : gap === 0 ? "0%" : (gap * 100).toFixed(digits) + "%";
   }
-  function experimentLine(value) {
-    return "<span class='sub'>" + esc(T.experiment) + " · " + value + "</span>";
+  function experimentLine(value, label) {
+    return "<span class='sub'>" + esc(label || T.experiment) + " · " + value + "</span>";
   }
   function comparison(published, solver, assisted, showLabels) {
     var labels = [T.published, T.solverOnly, T.assisted];
@@ -65,6 +65,7 @@
       var u = r.size_kind ? T.size[r.size_kind] : null;
       var size = u ? "<span class='lib'>" + num(r.n1) + esc(u[0]) + "</span><span class='sub'>" + num(r.n2) + esc(u[1]) + "</span>" : "–";
       var isTimPassLib = r.library === "TimPassLib";
+      var isMIPLIB = r.library === "MIPLIB 2017";
       var verified = r.llm4rail_primal;
       var verifiedLink = verified == null ? "" : "<a href='" + esc(r.evidence_url) + "' title='" +
         esc(T.tip.verifiedObjective) + "'>" + num(verified) + "</a>";
@@ -78,16 +79,25 @@
         gap = comparison(gap, percent(r.verified_gap, 4), percent(r.llm_verified_gap, 4));
         result = comparison(esc(T.vsPublished), difference(verified, r.best_known),
           difference(r.llm_verified_objective, r.best_known));
-      } else if (r.library === "PESPlib" && (verified != null || r.llm4rail_dual != null)) {
+      } else if ((isMIPLIB || r.library === "PESPlib") && (verified != null || r.llm4rail_dual != null)) {
         var runBound = r.llm4rail_dual;
         var experimentGap = null;
         if (verified != null && runBound != null) {
           if (verified === runBound) experimentGap = 0;
           else if (verified !== 0) experimentGap = (verified - runBound) / Math.abs(verified);
         }
-        objective += experimentLine(verifiedLink || num(verified));
-        lowerBound += experimentLine(num(runBound, 2));
-        gap += experimentLine(percent(experimentGap, 4));
+        var label = isMIPLIB ? "Gurobi" : T.experiment;
+        objective += experimentLine(verifiedLink || num(verified), label);
+        lowerBound += experimentLine(num(runBound, 2), label);
+        gap += experimentLine(percent(experimentGap, 4), label);
+        var runs = window.LLM4RAIL_DATA.miplib_no_start;
+        var run = isMIPLIB && runs && runs[r.instance];
+        if (run) {
+          var link = "<a href='" + esc(r.evidence_url) + "/llm'>" + num(run.primal) + "</a>";
+          objective += experimentLine(link, "LLM+Gurobi");
+          lowerBound += experimentLine(num(run.dual) + " (" + esc(run.dual_evidence) + ")", "LLM+Gurobi");
+          gap += experimentLine(percent((run.primal - run.dual) / Math.abs(run.primal), 4), "LLM+Gurobi");
+        }
       } else if (verifiedLink) {
         result += "<br>" + verifiedLink;
       }

@@ -1,0 +1,76 @@
+
+Gurobi 14.0.0 (linux64, Python) logging started Fri Dec 25 16:46:59 2026
+
+Set parameter SoftMemLimit to value 32
+Set parameter LogFile to value "result/solver/extend3.log"
+Set parameter Threads to value 8
+Read MPS format model from file inputs/model.mps.gz
+Reading time = 0.02 seconds
+icir97_potential: 3314 rows, 2112 columns, 9942 nonzeros
+Set parameter MIPGap to value 0
+Set parameter MIPFocus to value 1
+Set parameter IntFeasTol to value 1e-08
+Set parameter Threads to value 8
+Set parameter Seed to value 0
+Set parameter SoftMemLimit to value 32
+Set parameter TimeLimit to value 40
+Set parameter MIPGap to value 0
+Set parameter MIPFocus to value 1
+Set parameter IntFeasTol to value 1e-08
+Set parameter Threads to value 8
+Set parameter Seed to value 0
+Set parameter SoftMemLimit to value 32
+Set parameter TimeLimit to value 3.9759000000000015e+01
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  3.9759000000000015e+01
+SoftMemLimit  32
+IntFeasTol  1e-08
+MIPGap  0
+MIPFocus  1
+Threads  8
+
+Optimize a model with 1882 rows, 817 columns and 4774 nonzeros (Min)
+Model fingerprint: 0x8fb54e4c
+Model has 115 linear objective coefficients and an objective constant of 6328
+Variable types: 312 continuous, 505 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 6e+01]
+  Objective range  [1e+00, 6e+00]
+  Bounds range     [1e+00, 8e+01]
+  RHS range        [1e+00, 6e+01]
+
+Warning: Completing partial solution with 505 unfixed non-continuous variables out of 505
+User MIP start produced solution with objective 6480 (0.02s)
+User MIP start produced solution with objective 6448 (0.02s)
+User MIP start produced solution with objective 6403 (0.02s)
+User MIP start produced solution with objective 6397 (0.02s)
+User MIP start produced solution with objective 6325 (0.16s)
+User MIP start produced solution with objective 6325 (0.17s)
+Loaded user MIP start with objective 6325
+
+Presolve removed 1521 rows and 651 columns
+Presolve time: 0.03s
+Presolved: 361 rows, 166 columns, 839 nonzeros
+Variable types: 49 continuous, 117 integer (13 binary)
+
+Root relaxation: cutoff, 134 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0     cutoff    0      6325.00000 6325.00000  0.00%     -    0s
+
+Explored 1 nodes (134 simplex iterations) in 0.20 seconds (0.02 work units)
+Thread count was 8 (of 40 available processors)
+
+Solution count 6: 6325 6325 6397 ... 6480
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 6.325000000000e+03, best bound 6.325000000000e+03, gap 0.0000%
+
+User-callback calls 732, time in user-callback 0.13 sec

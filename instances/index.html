@@ -52,7 +52,7 @@
     <div class="wrap">
       <p class="kicker">Instance catalogue</p>
       <h1 id="cat-cap">Railway benchmark instances and their published records</h1>
-      <p>The catalogue covers 166 entries across four libraries. For TimPassLib, read each column from top to bottom to compare the published record, Gurobi alone and the LLM with Gurobi.</p>
+      <p>The catalogue covers 166 entries across four libraries. PESPlib, TimPassLib and MIPLIB show Gurobi results below the published records. A third line shows LLM + Gurobi results for all 21 TimPassLib instances and two MIPLIB instances.</p>
     </div>
   </section>
 
@@ -83,6 +83,7 @@
       <a class="btn ghost" href="../data/instances.json" download>Download JSON</a>
       <a class="btn ghost" href="../evidence/PESPlib/results.csv" download>Download PESPlib Gurobi results</a>
       <a class="btn ghost" href="../evidence/TimPassLib/results.csv" download>Download TimPassLib Gurobi baseline</a>
+      <a class="btn ghost" href="../evidence/MIPLIB-2017/results.csv" download>Download MIPLIB results</a>
     </div>
 
     <div class="callout">
@@ -92,7 +93,7 @@
       <p>The first line shows the <a href="https://timpasslib.aalto.fi/solutions.html">TimPassLib records</a> checked on 2026-12-29. Both experiments use the objective from the official verifier. Gurobi alone uses its solver bound. The LLM run uses its final global lower bound, which can come from a relaxation or a certificate. A dash marks a missing verified solution or gap. LLM4Rail shows each experimental upper bound minus the published upper bound. Negative values indicate an improvement.</p>
       <p><strong>DISPLIB</strong>: we compare the <a href="https://displib.github.io/">DISPLIB 2025 competition records</a>, <a href="https://doi.org/10.1016/j.jrtpm.2026.100600">Fuchs et al. (Appendix B, Tables B.8–B.15)</a>, and <a href="https://doi.org/10.4230/OASIcs.ATMOS.2026.6">Stärk et al. (Appendix A, Tables 5–7)</a>. The official verifier confirms 98 of the selected upper bounds using competition solutions or the <a href="https://git.zib.de/api/v4/projects/lstaerk%2Ftdpnw-instances/repository/files/solutions%2Fdisplib_problems_solutions_2026-07-03.zip/raw?ref=HEAD">supplementary solutions from Stärk et al.</a>. The other 14 are Wabtec values reported by Fuchs et al. for which we found no public solution files to check.</p>
       <p>DISPLIB lower bounds come from the cited papers or the nonnegativity of the objective. We exclude reported values that conflict with verified solutions or proven optima. Fuchs et al. model resource precedence in continuous time, while the official verifier checks the order of events. The catalogue attributes the retained paper bounds to their authors. Individual lower-bound certificates have yet to be replayed for the catalogue. Table 3 of Trautsch et al. reports aggregate results and supplies no individual values.</p>
-      <p><strong>MIPLIB</strong>: <a href="https://miplib.zib.de/tag_easy.html">Easy</a> and <a href="https://miplib.zib.de/tag_hard.html">Hard</a> are difficulty tags. Both bounds use the values marked optimal in the <a href="https://miplib.zib.de/downloads/miplib2017-v37.solu">MIPLIB 2017 solution file, version 37</a>. The objective at the top of the <a href="https://miplib.zib.de/instance_details_rail03.html">rail03</a> details page agrees with v37. Its downloadable solution list shows −823.4828.</p>
+      <p><strong>MIPLIB</strong>: <a href="https://miplib.zib.de/tag_easy.html">Easy</a> and <a href="https://miplib.zib.de/tag_hard.html">Hard</a> are difficulty tags. Both bounds use the values marked optimal in the <a href="https://miplib.zib.de/downloads/miplib2017-v37.solu">MIPLIB 2017 solution file, version 37</a>. The objective at the top of the <a href="https://miplib.zib.de/instance_details_rail03.html">rail03</a> details page agrees with v37. Its downloadable solution list shows −823.4828. The Gurobi line shows cold starts on all 15 models. The two timeouts also have LLM+Gurobi runs with no external starting solution. Each run had a 150-minute limit. The rail03 lower bound has an exact certificate (E1). The icir97_potential lower bound comes from a numerical solve of a relaxation (E3). Improvements are measured against published records.</p>
       <p>Related models count as separate entries. The downloads use <code>family</code> to mark confirmed relationships. PESPlib and TimPassLib share the base networks R1L1–R4L4. TimPassLib adds passenger routing and its objective. PESPlib includes the corresponding variants R1L1v and R4L4v. In MIPLIB, timtab1CUTS adds constraints to timtab1, and ic97, icir97 and nh97 each have potential and tension versions. The two icir97 models have optimal values of 6325 and 6375 respectively.</p>
       <p>DISPLIB also includes related variants. The Siemens instances have <code>smi_headway</code> versions with headway requirements and <code>smi_close</code> versions without them. The Dovrebanen, Oslo-area and Wabtec instances include different dispatching windows on the same networks. The 112 official instance files have distinct contents, and the catalogue counts each file separately. See the <a href="https://displib.github.io/">official DISPLIB groups</a>.</p>
     </div>
@@ -107,8 +108,8 @@
   </div>
 </footer>
 
-<script src="../assets/js/data.js?v=tim-20261229"></script>
+<script src="../assets/js/data.js?v=miplib-20261229"></script>
 <script src="../assets/js/i18n.js?v=tim-20261229"></script>
-<script src="../assets/js/instances.js?v=tim-20261229"></script>
+<script src="../assets/js/instances.js?v=miplib-20261229"></script>
 </body>
 </html>

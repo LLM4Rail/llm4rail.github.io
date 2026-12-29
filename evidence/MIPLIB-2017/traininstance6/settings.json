@@ -1,0 +1,19 @@
+{
+  "instance": "traininstance6",
+  "model_sha256": "df54705283b28fc0cacf03ae41032a95ce1be0f3c85bd4cf8e412a307eedda72",
+  "gurobi_version": [
+    14,
+    0,
+    0
+  ],
+  "variables": 10218,
+  "constraints": 12309,
+  "model_sense": 1,
+  "mip_starts": 0,
+  "threads": 8,
+  "seed": 0,
+  "time_limit": 9000.0,
+  "mip_gap": 0.0001,
+  "mip_gap_abs": 1e-10,
+  "rlimit_as_bytes": 34359738368
+}

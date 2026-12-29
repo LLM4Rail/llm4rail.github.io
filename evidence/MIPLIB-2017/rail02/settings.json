@@ -1,0 +1,19 @@
+{
+  "instance": "rail02",
+  "model_sha256": "6b63d7eba78d4d189f82ffdd90fa709594ee8e8345f5154f7ff5e5f6d1cd511b",
+  "gurobi_version": [
+    14,
+    0,
+    0
+  ],
+  "variables": 270869,
+  "constraints": 95791,
+  "model_sense": 1,
+  "mip_starts": 0,
+  "threads": 8,
+  "seed": 0,
+  "time_limit": 9000.0,
+  "mip_gap": 0.0001,
+  "mip_gap_abs": 1e-10,
+  "rlimit_as_bytes": 34359738368
+}

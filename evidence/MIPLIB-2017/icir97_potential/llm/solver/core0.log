@@ -1,0 +1,78 @@
+
+Gurobi 14.0.0 (linux64, Python) logging started Fri Dec 25 16:45:39 2026
+
+Set parameter SoftMemLimit to value 32
+Set parameter LogFile to value "result/solver/core0.log"
+Set parameter Threads to value 8
+Read MPS format model from file inputs/model.mps.gz
+Reading time = 0.02 seconds
+icir97_potential: 3314 rows, 2112 columns, 9942 nonzeros
+Set parameter MIPGap to value 0
+Set parameter MIPGapAbs to value 1e-05
+Set parameter Threads to value 8
+Set parameter Seed to value 0
+Set parameter SoftMemLimit to value 32
+Set parameter TimeLimit to value 90
+Set parameter MIPGap to value 0
+Set parameter MIPGapAbs to value 1e-05
+Set parameter Threads to value 8
+Set parameter Seed to value 0
+Set parameter SoftMemLimit to value 32
+Set parameter TimeLimit to value 8.9796000000000049e+01
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  8.9796000000000049e+01
+SoftMemLimit  32
+MIPGap  0
+MIPGapAbs  1e-05
+Threads  8
+
+Optimize a model with 430 rows, 153 columns and 956 nonzeros (Min)
+Model fingerprint: 0x71af706b
+Model has 41 linear objective coefficients and an objective constant of 53
+Variable types: 105 continuous, 48 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 6e+01]
+  Objective range  [1e+00, 6e+00]
+  Bounds range     [1e+00, 8e+01]
+  RHS range        [1e+00, 5e+01]
+
+Loaded user MIP start with objective 53
+
+Presolve removed 116 rows and 25 columns
+Presolve time: 0.00s
+Presolved: 314 rows, 128 columns, 791 nonzeros
+Found heuristic solution: objective 48.0000000
+Variable types: 81 continuous, 47 integer (12 binary)
+
+Root relaxation: objective 1.233333e+01, 112 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   12.33333    0   14   48.00000   12.33333  74.3%     -    0s
+     0     0   17.75545    0   13   48.00000   17.75545  63.0%     -    0s
+     0     0   29.87912    0    9   48.00000   29.87912  37.8%     -    0s
+H    0     0                      43.0000000   32.45055  24.5%     -    0s
+     0     0   32.45055    0    9   43.00000   32.45055  24.5%     -    0s
+     0     0   32.45055    0    7   43.00000   32.45055  24.5%     -    0s
+     0     0   32.45055    0    7   43.00000   32.45055  24.5%     -    0s
+     0     0   34.77778    0    7   43.00000   34.77778  19.1%     -    0s
+     0     2   34.77778    0    7   43.00000   34.77778  19.1%     -    0s
+
+Cutting planes:
+  Gomory: 11
+  MIR: 13
+  StrongCG: 1
+
+Explored 59 nodes (471 simplex iterations) in 0.08 seconds (0.02 work units)
+Thread count was 8 (of 40 available processors)
+
+Solution count 3: 43 48 53 
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 4.300000000000e+01, best bound 4.300000000000e+01, gap 0.0000%

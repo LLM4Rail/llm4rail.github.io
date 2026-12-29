@@ -1,0 +1,5 @@
+TimeLimit  8.9796000000000049e+01
+SoftMemLimit  32
+MIPGap  0
+MIPGapAbs  1e-05
+Threads  8

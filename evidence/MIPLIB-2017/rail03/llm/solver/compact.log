@@ -1,0 +1,91 @@
+
+Gurobi 14.0.0 (linux64, Python) logging started Fri Dec 25 17:00:29 2026
+
+Set parameter SoftMemLimit to value 32
+Set parameter LogFile to value "solver/compact.log"
+Set parameter Threads to value 8
+Set parameter MIPGap to value 1e-08
+Set parameter MIPFocus to value 1
+Set parameter DisplayInterval to value 10
+Set parameter TimeLimit to value 220
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  220
+SoftMemLimit  32
+MIPGap  1e-08
+MIPFocus  1
+DisplayInterval  10
+Threads  8
+
+Optimize a model with 2023 rows, 2656 columns and 43904 nonzeros (Min)
+Model fingerprint: 0xb66e8212
+Model has 2656 linear objective coefficients
+Variable types: 0 continuous, 2656 integer (2656 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [2e+00, 1e+01]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+
+Loaded user MIP start with objective -737.877
+
+Presolve removed 224 rows and 96 columns
+Presolve time: 0.17s
+Presolved: 1799 rows, 2560 columns, 40765 nonzeros
+Found heuristic solution: objective -718.9216766
+Variable types: 0 continuous, 2560 integer (2560 binary)
+Found heuristic solution: objective -754.2161173
+
+Root relaxation: objective -8.824714e+02, 1681 iterations, 0.05 seconds (0.02 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 -882.47140    0  326 -754.21612 -882.47140  17.0%     -    0s
+H    0     0                    -759.6217276 -882.47140  16.2%     -    0s
+H    0     0                    -796.6995617 -882.47140  10.8%     -    0s
+H    0     0                    -819.5162130 -882.47140  7.68%     -    0s
+H    0     0                    -833.8273164 -882.47140  5.83%     -    0s
+H    0     0                    -836.8773161 -882.47140  5.45%     -    0s
+H    0     0                    -842.9550746 -882.47140  4.69%     -    0s
+H    0     0                    -849.6772928 -882.47140  3.86%     -    0s
+H    0     0                    -852.7439518 -882.47140  3.49%     -    0s
+H    0     0                    -852.9272871 -882.47140  3.46%     -    0s
+H    0     0                    -855.4161640 -882.47140  3.16%     -    0s
+H    0     0                    -855.6828360 -882.47140  3.13%     -    0s
+H    0     0                    -856.1772918 -882.47140  3.07%     -    0s
+H    0     0                    -856.3495210 -871.84688  1.81%     -    0s
+H    0     0                    -856.4550919 -871.84688  1.80%     -    0s
+H    0     0                    -856.5939824 -871.84688  1.78%     -    0s
+     0     0 -871.84688    0  126 -856.59398 -871.84688  1.78%     -    0s
+H    0     0                    -860.0995327 -871.84688  1.37%     -    0s
+H    0     0                    -860.8550996 -871.84688  1.28%     -    0s
+H    0     0                    -861.1995200 -871.84688  1.24%     -    0s
+H    0     0                    -864.2661790 -871.84688  0.88%     -    1s
+H    0     0                    -867.0717362 -871.83268  0.55%     -    1s
+     0     0 -871.32713    0  126 -867.07174 -871.32713  0.49%     -    1s
+     0     0 -868.31061    0   26 -867.07174 -868.31061  0.14%     -    1s
+     0     0 -868.31061    0   11 -867.07174 -868.31061  0.14%     -    1s
+H    0     0                    -867.0939654 -868.31061  0.14%     -    1s
+     0     0 -867.09397    0   19 -867.09397 -867.09397  0.00%     -    1s
+
+Cutting planes:
+  Gomory: 38
+  Clique: 72
+  MIR: 2
+  Zero half: 154
+
+Explored 1 nodes (2142 simplex iterations) in 1.23 seconds (0.42 work units)
+Thread count was 8 (of 40 available processors)
+
+Solution count 10: -867.094 -867.072 -864.266 ... -856.177
+No other solutions better than -867.094
+
+Optimal solution found (tolerance 1.00e-08)
+Best objective -8.670939654444e+02, best bound -8.670939654444e+02, gap 0.0000%
+
+User-callback calls 759, time in user-callback 0.56 sec

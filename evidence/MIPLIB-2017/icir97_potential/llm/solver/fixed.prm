@@ -1,0 +1,6 @@
+TimeLimit  45
+SoftMemLimit  32
+FeasibilityTol  1e-09
+OptimalityTol  1e-09
+Method  1
+Threads  8

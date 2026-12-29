@@ -1,0 +1,6 @@
+TimeLimit  3.9773000000000025e+01
+SoftMemLimit  32
+BestObjStop  6324.1
+MIPGap  0
+MIPFocus  1
+Threads  8

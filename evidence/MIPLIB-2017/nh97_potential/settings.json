@@ -1,0 +1,19 @@
+{
+  "instance": "nh97_potential",
+  "model_sha256": "90b1442fcd2bec315177d0f58da8130f4050c4b2078b34224f0f55b4b896a628",
+  "gurobi_version": [
+    14,
+    0,
+    0
+  ],
+  "variables": 1180,
+  "constraints": 1916,
+  "model_sense": 1,
+  "mip_starts": 0,
+  "threads": 8,
+  "seed": 0,
+  "time_limit": 9000.0,
+  "mip_gap": 0.0001,
+  "mip_gap_abs": 1e-10,
+  "rlimit_as_bytes": 34359738368
+}

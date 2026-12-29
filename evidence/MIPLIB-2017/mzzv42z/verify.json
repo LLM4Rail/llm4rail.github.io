@@ -1,0 +1,14 @@
+{
+  "objective": -20540.0,
+  "max_integrality_violation": 0.0,
+  "max_bound_violation": 0.0,
+  "max_constraint_violation": 0.0,
+  "instance": "mzzv42z",
+  "model_sha256": "a4673fa7217171672576f955d6a006eae706741bd1f35c56d5680d5f131a68ae",
+  "solution_sha256": "10e7502f0ea977fd038c29c133c3b4a1fce5928747e02c6a4dea3ac04d5a63a7",
+  "tolerance": 1e-06,
+  "reported_objective": -20540.0,
+  "objective_difference": 0.0,
+  "objective_matches": true,
+  "feasible": true
+}

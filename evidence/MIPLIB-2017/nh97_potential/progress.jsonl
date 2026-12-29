@@ -1,0 +1,12 @@
+{"event": "mip", "solver_seconds": 0.03981208801269531, "objective": null, "bound": -3776.0}
+{"event": "solution", "solver_seconds": 0.060678958892822266, "objective": 1470.9999999999861, "bound": -3776.0}
+{"event": "solution", "solver_seconds": 0.27329301834106445, "objective": 1466.999999999991, "bound": 1410.0}
+{"event": "solution", "solver_seconds": 0.2735629081726074, "objective": 1460.999999999983, "bound": 1410.0}
+{"event": "solution", "solver_seconds": 0.3025660514831543, "objective": 1455.9999999999834, "bound": 1410.0}
+{"event": "solution", "solver_seconds": 0.3464539051055908, "objective": 1445.9999999999955, "bound": 1410.0}
+{"event": "solution", "solver_seconds": 0.7177829742431641, "objective": 1445.000000000001, "bound": 1414.0000000000005}
+{"event": "solution", "solver_seconds": 0.7185239791870117, "objective": 1443.999999999968, "bound": 1414.0000000000005}
+{"event": "solution", "solver_seconds": 0.7515230178833008, "objective": 1434.9999999999993, "bound": 1414.8666666666668}
+{"event": "solution", "solver_seconds": 0.9414699077606201, "objective": 1423.9999999999998, "bound": 1414.8666666666668}
+{"event": "solution", "solver_seconds": 1.1867740154266357, "objective": 1420.0, "bound": 1417.9999999999989}
+{"event": "solution", "solver_seconds": 1.5044748783111572, "objective": 1418.0, "bound": 1417.9999999999989}
