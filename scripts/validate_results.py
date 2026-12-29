@@ -49,6 +49,7 @@ RESULT_FIELDS = [
     "solver", "hardware", "wall_seconds", "tokens", "skill", "library_record", "evidence_url",
     "gurobi_lower_bound", "verified_gap",
 ]
+ASSISTED_FIELDS = {"llm_verified_objective", "llm_global_bound", "llm_verified_gap", "llm_bound_method"}
 LIBRARIES = {"PESPlib", "TimPassLib", "DISPLIB", "MIPLIB 2017"}
 SIZE_KINDS = {"ev_act", "tr_op", "var_con"}
 STATUSES = {"open", "optimal", "no_bound"}
@@ -128,7 +129,27 @@ def check_baseline_row(r, where, rep):
             rep.error(where, f"{field} must be an https URL")
 
 
+def check_assisted_run(r, where, rep):
+    # A run can have a verified timetable even when Gurobi alone found none.
+    upper = r.get("llm_verified_objective")
+    lower = r.get("llm_global_bound")
+    gap = r.get("llm_verified_gap")
+    method = r.get("llm_bound_method")
+    if not isinstance(method, str) or not method.strip():
+        rep.error(where, "missing llm_bound_method")
+    if not all(is_number(v) for v in (upper, lower, gap)):
+        rep.error(where, "LLM run requires a verified objective, final global bound and gap")
+    elif lower > upper or (upper == 0 and lower != 0):
+        rep.error(where, "invalid LLM run bounds")
+    else:
+        expected = 0 if upper == lower else (upper - lower) / abs(upper)
+        if not close(gap, round(expected, 8), abs_=1e-10):
+            rep.error(where, f"llm_verified_gap {gap} should be {expected:.8f}")
+
+
 def check_result(r, where, base, rep, today):
+    if r["library"] == "TimPassLib":
+        check_assisted_run(r, where, rep)
     state = r.get("llm4rail")
     bound, gap = r.get("gurobi_lower_bound"), r.get("verified_gap")
     if bound is not None and not is_number(bound):
@@ -317,6 +338,8 @@ def validate(root=ROOT, evidence_root=None, today=None):
             rep.error(where, "duplicate library + instance")
         seen.add(key)
         unknown = set(r) - set(BASE_FIELDS) - set(RESULT_FIELDS)
+        if r.get("library") == "TimPassLib":
+            unknown -= ASSISTED_FIELDS
         if unknown:
             rep.error(where, f"unknown fields: {', '.join(sorted(unknown))}")
         n_errors = len(rep.errors)

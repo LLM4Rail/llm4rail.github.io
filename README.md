@@ -48,7 +48,7 @@ The validator checks the baseline fields (gap, status, bound order), every LLM4R
 - `record`, `source`, and `upper_evidence` describe `best_known`. `bound_record`, `bound_source`, and `bound_evidence` describe `best_bound`.
 - `gap` is the public baseline gap, the difference between the bounds divided by the absolute upper bound. Equal bounds give zero gap. Status codes are `open`, `optimal`, and `no_bound`. The table labels for sets, statuses, and evidence codes are in `assets/js/i18n.js`.
 
-TimPassLib experiment rows with a verified timetable also carry `gurobi_lower_bound` and `verified_gap`. The site displays this gap, based on `llm4rail_primal` and the same run's Gurobi lower bound.
+For TimPassLib, the Gurobi run uses `llm4rail_primal`, `gurobi_lower_bound` and `verified_gap`. The LLM-assisted run uses `llm_verified_objective`, `llm_global_bound` and `llm_verified_gap`. Its final global bound comes from `llm_bound_method`. Each gap uses the verified objective and lower bound of the same run.
 
 When a new result is verified, update the affected value and its evidence fields, then reconcile `gap`, `status`, and the totals in both languages. Set `llm4rail` and add its bilingual labels to `i18n.js` when publishing a project result.
 
@@ -59,6 +59,6 @@ A project result (`llm4rail` other than `pending`) also carries `llm4rail_primal
 - PESPlib records table: https://timpasslib.aalto.fi/pesplib.html (read 2026-11-11)
   - Activity counts (`n2`) are taken from the instance files in set-01. The records table lists more: one more for 15 instances and twenty more for R4L2 (checked 2026-11-16). Event counts agree.
 - MIPLIB 2017 Easy and Hard tags and solution file v37: https://miplib.zib.de/download.html
-- TimPassLib solutions page: https://timpasslib.aalto.fi/solutions.html (read 2026-12-27)
+- TimPassLib solutions page: https://timpasslib.aalto.fi/solutions.html (read 2026-12-29)
 - DISPLIB: https://displib.github.io/ (repository github.com/displib/displib.github.io, last updated 2025-09-18)
 - DISPLIB paper results: [Fuchs et al., Appendix B](https://doi.org/10.1016/j.jrtpm.2026.100600) and [Stärk et al., Appendix A](https://doi.org/10.4230/OASIcs.ATMOS.2026.6)

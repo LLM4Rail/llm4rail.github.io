@@ -17,9 +17,22 @@
   function experimentLine(value) {
     return "<span class='sub'>" + esc(T.experiment) + " · " + value + "</span>";
   }
+  function comparison(published, solver, assisted, showLabels) {
+    var labels = [T.published, T.solverOnly, T.assisted];
+    return [published, solver, assisted].map(function (value, i) {
+      var label = "<span class='" + (showLabels ? "method" : "sr-only") + "'>" + esc(labels[i]) + "</span>";
+      return "<span class='comparison-line'>" + label + "<span>" + value + "</span></span>";
+    }).join("");
+  }
+  function difference(value, reference) {
+    if (value == null) return "–";
+    var delta = value - reference;
+    return (delta > 0 ? "+" : "") + num(delta);
+  }
   function opt(value, label) { var o = document.createElement("option"); o.value = value; o.textContent = label; return o; }
   function recordLink(label, record, source, evidence) {
-    return esc(label) + " · <a href='" + esc(source) + "' title='" + esc(T.evidence[evidence]) + "'>" + esc(record) + "</a>";
+    var citation = esc(record).replace(/\d{4}-\d{2}-\d{2}/g, "<time>$&</time>");
+    return esc(label) + " · <a href='" + esc(source) + "' title='" + esc(T.evidence[evidence]) + "'>" + citation + "</a>";
   }
 
   lib.appendChild(opt("", T.allLibs)); libs.forEach(function (l) { lib.appendChild(opt(l, l)); });
@@ -58,21 +71,26 @@
       var objective = num(r.best_known);
       var lowerBound = num(r.best_bound);
       var gap = percent(r.gap, r.gap < 0.1 ? 2 : 1);
-      var runBound = isTimPassLib ? r.gurobi_lower_bound : r.llm4rail_dual;
-      var showComparison = (isTimPassLib || r.library === "PESPlib") &&
-        (verified != null || runBound != null);
-      if (showComparison) {
-        var experimentGap = isTimPassLib ? r.verified_gap : null;
-        if (!isTimPassLib && verified != null && runBound != null) {
+      var result = esc(T.llm4rail[r.llm4rail]);
+      if (isTimPassLib) {
+        objective = comparison(objective, verifiedLink || "–", num(r.llm_verified_objective), true);
+        lowerBound = comparison(lowerBound, num(r.gurobi_lower_bound, 4), num(r.llm_global_bound, 4));
+        gap = comparison(gap, percent(r.verified_gap, 4), percent(r.llm_verified_gap, 4));
+        result = comparison(esc(T.vsPublished), difference(verified, r.best_known),
+          difference(r.llm_verified_objective, r.best_known));
+      } else if (r.library === "PESPlib" && (verified != null || r.llm4rail_dual != null)) {
+        var runBound = r.llm4rail_dual;
+        var experimentGap = null;
+        if (verified != null && runBound != null) {
           if (verified === runBound) experimentGap = 0;
           else if (verified !== 0) experimentGap = (verified - runBound) / Math.abs(verified);
         }
         objective += experimentLine(verifiedLink || num(verified));
-        lowerBound += experimentLine(num(runBound, isTimPassLib ? 4 : 2));
+        lowerBound += experimentLine(num(runBound, 2));
         gap += experimentLine(percent(experimentGap, 4));
+      } else if (verifiedLink) {
+        result += "<br>" + verifiedLink;
       }
-      var resultLabel = isTimPassLib && runBound != null && verified == null
-        ? T.noVerifiedTimetable : T.llm4rail[r.llm4rail];
       var sharedRecord = r.source === r.bound_source && r.record === r.bound_record && r.upper_evidence === r.bound_evidence;
       var records = recordLink(sharedRecord ? T.source.both : T.source.upper, r.record, r.source, r.upper_evidence);
       if (r.bound_source && !sharedRecord) {
@@ -87,8 +105,7 @@
         "<td class='num'>" + gap + "</td>" +
         "<td class='nw'><span class='status s-" + r.status + "'>" + esc(T.status[r.status]) + "</span></td>" +
         "<td class='rec'>" + records + "</td>" +
-        "<td>" + esc(resultLabel) +
-          (showComparison || !verifiedLink ? "" : "<br>" + verifiedLink) + "</td>" +
+        "<td>" + result + "</td>" +
         "</tr>";
     }).join("") || "<tr><td colspan='9'>" + T.none + "</td></tr>";
     count.textContent = T.count(rows.length, all.length);
