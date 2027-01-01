@@ -1,0 +1,20 @@
+{
+  "instance": "R4L4",
+  "period": 60,
+  "verified_objective": 35554983,
+  "global_lower_bound": 15027482,
+  "relative_gap": 0.57734526,
+  "bound_method": "integer_cycle_certificate",
+  "gurobi_reported_global_lower_bound": null,
+  "first_verified_minutes": 12.13172,
+  "wall_minutes": 145.010875,
+  "original_instance_sha256": "4616d4c2ad49bef710a67c692f54aeafa3aa5668a292ffb0e99f4ac82cf4d0bb",
+  "lp_sha256_uncompressed": "458c9f97caee3044194e9d5a9351acd0c40d834933c48282a4c6c9dadbff1340",
+  "solution_sha256": "52d2735569c89415c413a2920e7eab9aadd5d0f8de6bd4004e163658e68ef5f0",
+  "model": "../model.lp.gz",
+  "certificate": "bounds3/priceB.cert.gz",
+  "checker": "scripts/check_price.py",
+  "certificate_check_output": "bounds3/priceB.json",
+  "selected_solver_log": "solver/priceB.log",
+  "official_verifier_excerpt": "verify.log"
+}
