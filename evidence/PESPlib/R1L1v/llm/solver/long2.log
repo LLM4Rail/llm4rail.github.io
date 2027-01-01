@@ -1,0 +1,84 @@
+
+Gurobi 14.0.0 (linux64, Python) logging started Fri Jan  1 19:16:49 2027
+
+Set parameter LogFile to value "solver/long2.log"
+Set parameter Threads to value 8
+Set parameter Threads to value 8
+Set parameter Seed to value 0
+Set parameter Method to value 2
+Set parameter Presolve to value 1
+Set parameter TimeLimit to value 95
+Set parameter Crossover to value 0
+Set parameter BarConvTol to value 1e-07
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  95
+Method  2
+BarConvTol  1e-07
+Crossover  0
+Presolve  1
+Threads  8
+
+Optimize a model with 5849 rows, 124468 columns and 2972772 nonzeros (Max)
+Model fingerprint: 0xe292324e
+Model has 124468 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 6e+01]
+  Objective range  [1e+00, 9e+02]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [2e+00, 8e+04]
+
+Presolve time: 0.93s
+Presolved: 5849 rows, 124468 columns, 2972772 nonzeros
+Ordering time: 0.88s
+
+Barrier statistics:
+ AA' NZ     : 4.015e+06
+ Factor NZ  : 1.403e+07 (roughly 160 MB of memory)
+ Factor Ops : 4.507e+10 (less than 1 second per iteration)
+ Threads    : 8
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   2.97275281e+11  2.13301958e+07  1.06e+07 2.45e+03  3.89e+07     4s
+   1   6.37244910e+10  1.93791257e+08  3.69e+06 2.68e+03  1.47e+07     4s
+   2  -2.88707950e+10  2.95344901e+08  1.00e+06 1.49e+03  5.08e+06     5s
+   3  -3.90010537e+10  3.47695755e+08  2.12e+05 6.91e+02  1.58e+06     5s
+   4  -2.43780546e+10  3.27303009e+08  4.07e+04 2.39e+02  4.69e+05     6s
+   5  -5.36952592e+09  2.50083357e+08  1.75e+03 3.74e+01  5.60e+04     6s
+   6  -1.09092989e+09  2.14250792e+08  2.90e+02 4.42e+00  1.11e+04     7s
+   7  -2.96989769e+08  1.59874706e+08  6.89e+01 1.57e+00  3.72e+03     7s
+   8  -1.46683016e+08  1.28279375e+08  3.38e+01 1.10e+00  2.21e+03     8s
+   9  -9.67692723e+07  1.06190450e+08  2.36e+01 8.35e-01  1.62e+03     8s
+  10  -6.19407402e+07  8.92434970e+07  1.66e+01 6.37e-01  1.20e+03     9s
+  11  -3.25866657e+07  7.12558443e+07  1.06e+01 4.43e-01  8.21e+02     9s
+  12  -1.47887374e+07  6.09617347e+07  7.51e+00 3.26e-01  5.97e+02    10s
+  13  -3.09278658e+06  5.39172841e+07  5.42e+00 2.48e-01  4.48e+02    10s
+  14   1.00542739e+07  4.48322420e+07  3.01e+00 1.41e-01  2.72e+02    11s
+  15   2.11652210e+07  3.88426578e+07  9.74e-01 7.63e-02  1.37e+02    11s
+  16   2.42650570e+07  3.51042934e+07  6.00e-01 4.38e-02  8.41e+01    11s
+  17   2.66795408e+07  3.35603521e+07  3.56e-01 2.84e-02  5.33e+01    12s
+  18   2.83315432e+07  3.25003343e+07  2.08e-01 1.68e-02  3.23e+01    12s
+  19   2.94204222e+07  3.18276192e+07  1.17e-01 8.80e-03  1.86e+01    13s
+  20   3.04352842e+07  3.14721328e+07  4.01e-02 3.88e-03  8.01e+00    13s
+  21   3.08554938e+07  3.13105411e+07  1.50e-02 1.76e-03  3.52e+00    14s
+  22   3.09735576e+07  3.12446870e+07  9.03e-03 9.34e-04  2.09e+00    14s
+  23   3.10649582e+07  3.12215820e+07  4.76e-03 5.75e-04  1.21e+00    15s
+  24   3.11444059e+07  3.12032025e+07  1.21e-03 3.29e-04  4.55e-01    15s
+  25   3.11706842e+07  3.11851326e+07  2.08e-04 7.67e-05  1.12e-01    16s
+  26   3.11776408e+07  3.11795736e+07  1.83e-05 1.04e-05  1.50e-02    16s
+  27   3.11782934e+07  3.11788081e+07  4.20e-06 2.70e-06  3.98e-03    17s
+  28   3.11784508e+07  3.11786046e+07  1.19e-06 7.21e-07  1.19e-03    17s
+  29   3.11784903e+07  3.11785567e+07  5.16e-07 2.72e-07  5.13e-04    18s
+  30   3.11785152e+07  3.11785293e+07  1.23e-07 3.51e-08  1.09e-04    18s
+  31   3.11785231e+07  3.11785248e+07  5.54e-07 1.40e-09  1.30e-05    19s
+  32   3.11785245e+07  3.11785245e+07  6.87e-08 0.00e+00  2.76e-07    19s
+  33   3.11785245e+07  3.11785245e+07  4.54e-09 2.05e-12  9.54e-10    20s
+
+Barrier solved model in 33 iterations and 19.81 seconds (12.96 work units)
+Optimal objective 3.11785245e+07
+

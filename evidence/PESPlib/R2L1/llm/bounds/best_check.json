@@ -1,0 +1,9 @@
+{
+  "certificate": "bounds/fc09.cert",
+  "cycles": 3737,
+  "denominator": 10000000,
+  "rhs_numerator": 273512077103678,
+  "excess_penalty": 838514,
+  "numerator": 273512076265164,
+  "integer_global_lower_bound": 27351208
+}

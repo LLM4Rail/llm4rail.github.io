@@ -1,0 +1,36 @@
+
+Gurobi 14.0.0 (linux64, Python) logging started Wed Dec 30 15:27:26 2026
+
+Set parameter Method to value 1
+Set parameter LogFile to value "solver/splitE500.log"
+Set parameter Threads to value 1
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 1 threads
+
+Non-default parameters:
+Method  1
+Threads  1
+
+Optimize a model with 3091 rows, 6385 columns and 105194 nonzeros (Min)
+Model fingerprint: 0xf81d4c82
+Model has 6349 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 6e+01]
+  Objective range  [1e+00, 7e+04]
+  Bounds range     [1e+00, 6e+01]
+  RHS range        [1e+01, 9e+02]
+
+Presolve removed 0 rows and 1219 columns
+Presolve time: 0.04s
+Presolved: 3091 rows, 5166 columns, 86218 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    0.0000000e+00   5.464117e+04   0.000000e+00      0s
+Warning: Markowitz tolerance tightened to 0.0625
+   11000    2.0761427e+07   1.780407e+04   0.000000e+00      5s
+   11120    2.0761889e+07   0.000000e+00   0.000000e+00      5s
+
+Solved in 11120 iterations and 5.17 seconds (3.54 work units)
+Optimal objective  2.076188867e+07

@@ -1,0 +1,20 @@
+{
+  "instance": "R1L4",
+  "period": 60,
+  "verified_objective": 25877852,
+  "global_lower_bound": 18644627,
+  "relative_gap": 0.27951412,
+  "bound_method": "integer_cycle_certificate",
+  "gurobi_reported_global_lower_bound": 18647315.64891,
+  "first_verified_minutes": 5.094725,
+  "wall_minutes": 146.98733,
+  "original_instance_sha256": "2a88a413eb9c4099747725a2d1ba8f2044d6178f5eed6798593482db6c995362",
+  "lp_sha256_uncompressed": "4e012e663875c999df190c546fb335f1b1d9592cbd70a5de974877f98670ffd5",
+  "solution_sha256": "2c67cac64930e6e04bfc850def585ce3028630a72f89cc319e668702c10756cf",
+  "model": "../model.lp.gz",
+  "certificate": "certificate/lift012.txt.gz",
+  "checker": "scripts/check_flips.py",
+  "certificate_check_output": "certificate/final_check.log",
+  "selected_solver_log": "solver/lift012.log",
+  "official_verifier_excerpt": "verify.log"
+}

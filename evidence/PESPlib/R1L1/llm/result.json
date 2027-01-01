@@ -1,0 +1,20 @@
+{
+  "instance": "R1L1",
+  "period": 60,
+  "verified_objective": 29824049,
+  "global_lower_bound": 20774749,
+  "relative_gap": 0.30342292,
+  "bound_method": "integer_cycle_certificate",
+  "gurobi_reported_global_lower_bound": 9402520.40825,
+  "first_verified_minutes": 2.501267,
+  "wall_minutes": 147.153512,
+  "original_instance_sha256": "791f08a51713d56f51404ca149d037f445d529894200398b2cc05d3b31f348dd",
+  "lp_sha256_uncompressed": "aab3ff126a0e69574dd0407b2751ef1b46e9f7eeb1253713c53f9a9807a43a5c",
+  "solution_sha256": "37c375a6a43d653116a0ad4f49f9dcacd5e6661d2ca66683cf8603ef485ad98b",
+  "model": "../model.lp.gz",
+  "certificate": "certificate/splitE5.txt.gz",
+  "checker": "scripts/check_strong.py",
+  "certificate_check_output": "certificate/splitE5.check.log",
+  "selected_solver_log": "solver/splitE500.log",
+  "official_verifier_excerpt": "verify.log"
+}

@@ -1,0 +1,20 @@
+{
+  "instance": "R2L1",
+  "period": 60,
+  "verified_objective": 39888063,
+  "global_lower_bound": 27351208,
+  "relative_gap": 0.31430092,
+  "bound_method": "integer_cycle_certificate",
+  "gurobi_reported_global_lower_bound": 14882522.912407,
+  "first_verified_minutes": 4.764235,
+  "wall_minutes": 146.230817,
+  "original_instance_sha256": "09b1c713e235849d0fdb28e092936dca0700979b0958e3ec9d685dd1fdc8c131",
+  "lp_sha256_uncompressed": "bb0948a99bd7d43f789d2bfcc9d4636cae8e48a2830e21856179d7a9c89ea1a1",
+  "solution_sha256": "387b04a129b8a14a031bf9e6a467c7ac0275648e1469e130355af098da8f3986",
+  "model": "../model.lp.gz",
+  "certificate": "bounds/fc09.cert.gz",
+  "checker": "scripts/proof_plus.py",
+  "certificate_check_output": "bounds/best_check.json",
+  "selected_solver_log": "solver/fc09.log",
+  "official_verifier_excerpt": "verify.log"
+}
