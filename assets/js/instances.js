@@ -65,6 +65,8 @@
       var u = r.size_kind ? T.size[r.size_kind] : null;
       var size = u ? "<span class='lib'>" + num(r.n1) + esc(u[0]) + "</span><span class='sub'>" + num(r.n2) + esc(u[1]) + "</span>" : "–";
       var isTimPassLib = r.library === "TimPassLib";
+      var isPESPlib = r.library === "PESPlib";
+      var hasAssistedPESP = isPESPlib && r.llm_verified_objective != null;
       var isMIPLIB = r.library === "MIPLIB 2017";
       var verified = r.llm4rail_primal;
       var verifiedLink = verified == null ? "" : "<a href='" + esc(r.evidence_url) + "' title='" +
@@ -73,19 +75,24 @@
       var lowerBound = num(r.best_bound);
       var gap = percent(r.gap, r.gap < 0.1 ? 2 : 1);
       var result = esc(T.llm4rail[r.llm4rail]);
-      if (isTimPassLib) {
-        objective = comparison(objective, verifiedLink || "–", num(r.llm_verified_objective), true);
-        lowerBound = comparison(lowerBound, num(r.gurobi_lower_bound, 4), num(r.llm_global_bound, 4));
-        gap = comparison(gap, percent(r.verified_gap, 4), percent(r.llm_verified_gap, 4));
+      var runBound = isTimPassLib ? r.gurobi_lower_bound : r.llm4rail_dual;
+      var experimentGap = isTimPassLib ? r.verified_gap : null;
+      if (!isTimPassLib && verified != null && runBound != null) {
+        if (verified === runBound) experimentGap = 0;
+        else if (verified !== 0) experimentGap = (verified - runBound) / Math.abs(verified);
+      }
+      if (isTimPassLib || hasAssistedPESP) {
+        var assistedValue = num(r.llm_verified_objective);
+        if (hasAssistedPESP) {
+          assistedValue = "<a href='" + esc(r.evidence_url) + "/llm' title='" +
+            esc(T.tip.verifiedObjective) + "'>" + assistedValue + "</a>";
+        }
+        objective = comparison(objective, verifiedLink || "–", assistedValue, true);
+        lowerBound = comparison(lowerBound, num(runBound, isPESPlib ? 2 : 4), num(r.llm_global_bound, 4));
+        gap = comparison(gap, percent(experimentGap, 4), percent(r.llm_verified_gap, 4));
         result = comparison(esc(T.vsPublished), difference(verified, r.best_known),
           difference(r.llm_verified_objective, r.best_known));
-      } else if ((isMIPLIB || r.library === "PESPlib") && (verified != null || r.llm4rail_dual != null)) {
-        var runBound = r.llm4rail_dual;
-        var experimentGap = null;
-        if (verified != null && runBound != null) {
-          if (verified === runBound) experimentGap = 0;
-          else if (verified !== 0) experimentGap = (verified - runBound) / Math.abs(verified);
-        }
+      } else if ((isMIPLIB || isPESPlib) && (verified != null || runBound != null)) {
         var label = isMIPLIB ? "Gurobi" : T.experiment;
         objective += experimentLine(verifiedLink || num(verified), label);
         lowerBound += experimentLine(num(runBound, 2), label);

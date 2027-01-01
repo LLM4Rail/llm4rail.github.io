@@ -4,6 +4,8 @@
 
 The catalogue reports the objective recomputed by the **official PESPlib verifier** from each saved timetable. All 18 solutions are feasible. All runs reached the time limit. No run improved the frozen best feasible value or the published lower bound.
 
+See [GPT‑6.3 Astra and Gurobi experiments](LLM-README.md) for the assisted runs and their validation evidence.
+
 ## What the numbers mean
 
 The period is 60 minutes. For activity \(a\), the integer duration lies between its lower and upper bounds. On each fundamental cycle the signed durations sum to an integer multiple of 60. The model minimizes weighted slack, with the weighted lower bounds subtracted before optimization.
