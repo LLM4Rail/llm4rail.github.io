@@ -1,0 +1,43 @@
+
+Gurobi 14.0.0 (linux64, Python) logging started Wed Dec 30 22:57:36 2026
+
+Set parameter LogFile to value "solver/lb81.log"
+Set parameter Threads to value 1
+Set parameter Method to value 1
+Set parameter TimeLimit to value 88
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  88
+Method  1
+Threads  1
+
+Optimize a model with 8221 rows, 13173 columns and 315046 nonzeros (Min)
+Model fingerprint: 0x7a659e3e
+Model has 13106 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 6e+01]
+  Objective range  [1e+00, 8e+04]
+  Bounds range     [1e+00, 6e+01]
+  RHS range        [6e+01, 9e+02]
+
+Presolve removed 0 rows and 3363 columns
+Presolve time: 0.10s
+Presolved: 8221 rows, 9810 columns, 234057 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    0.0000000e+00   1.409262e+05   0.000000e+00      0s
+Warning: Markowitz tolerance tightened to 0.03125
+   11090    1.9882486e+07   2.362232e+06   0.000000e+00      5s
+   16292    2.0212266e+07   2.464301e+07   0.000000e+00     10s
+   20610    2.0351058e+07   4.547589e+06   0.000000e+00     15s
+   24400    2.0419393e+07   7.574880e+05   0.000000e+00     20s
+   27920    2.0456615e+07   1.800232e+05   0.000000e+00     25s
+   31300    2.0469846e+07   2.735906e+05   0.000000e+00     30s
+   32458    2.0470974e+07   0.000000e+00   0.000000e+00     32s
+
+Solved in 32458 iterations and 31.55 seconds (28.78 work units)
+Optimal objective  2.047097449e+07
