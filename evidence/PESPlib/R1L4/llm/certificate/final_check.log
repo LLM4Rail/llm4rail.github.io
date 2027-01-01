@@ -1,0 +1,16 @@
+{
+  "instance_sha256": "2a88a413eb9c4099747725a2d1ba8f2044d6178f5eed6798593482db6c995362",
+  "certificate": "certificate/lift012.txt",
+  "certificate_sha256": "64aafe4801c392d7b10a05ded33808c77e86344fc468e7d09f52abf47aaae10a",
+  "cuts": 4534,
+  "scale": 100000000,
+  "weighted_rhs": 1864462699867697,
+  "upper_bound_correction": 970758,
+  "lower_bound": 18644627,
+  "integer_arithmetic": true,
+  "attempt_id": "lift012",
+  "log": "solver/lift012.log",
+  "scope": "original R1L4, all integer feasible durations",
+  "checker": "scripts/check_flips.py",
+  "level": "exact integer recomputation of nonnegative combination of valid cycle splits; independent of solver tolerances"
+}

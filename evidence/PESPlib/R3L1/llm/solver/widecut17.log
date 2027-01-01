@@ -1,0 +1,34 @@
+
+Gurobi 14.0.0 (linux64) logging started Thu Dec 31 11:22:56 2026
+
+Set parameter LogFile to value "solver/widecut17.log"
+Set parameter TimeLimit to value 1.1082561699999951e+02
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  1.1082561699999951e+02
+Method  1
+LogToConsole  0
+Threads  1
+
+Optimize a model with 24412 rows, 9145 columns and 698805 nonzeros (Min)
+Model has 9114 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+03]
+  Objective range  [1e+00, 6e+04]
+  Bounds range     [1e+00, 6e+01]
+  RHS range        [2e+00, 3e+03]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    2.5334772e+07   4.457525e+02   0.000000e+00      0s
+    1660    2.5352412e+07   3.144736e+06   0.000000e+00      5s
+    3450    2.5357810e+07   8.190986e+03   0.000000e+00     10s
+    4501    2.5358432e+07   0.000000e+00   0.000000e+00     13s
+
+Solved in 4501 iterations and 13.13 seconds (12.04 work units)
+Optimal objective  2.535843175e+07

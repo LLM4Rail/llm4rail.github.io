@@ -1,0 +1,36 @@
+
+Gurobi 14.0.0 (linux64) logging started Wed Dec 30 20:15:10 2026
+
+Set parameter LogFile to value "solver/long_010.log"
+Set parameter Threads to value 1
+Set parameter Seed to value 0
+Set parameter Method to value 1
+Set parameter Presolve to value 0
+Set parameter TimeLimit to value 540
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  540
+Method  1
+Presolve  0
+Threads  1
+
+Optimize a model with 11898 rows, 7563 columns and 385609 nonzeros (Min)
+Model has 7543 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 6e+01]
+  Objective range  [1e+00, 8e+04]
+  Bounds range     [1e+00, 6e+01]
+  RHS range        [2e+00, 1e+03]
+
+LP warm-start: use basis
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    2.7196204e+07   8.333168e-03   0.000000e+00      0s
+       9    2.7196205e+07   0.000000e+00   0.000000e+00      0s
+
+Solved in 9 iterations and 0.15 seconds (0.04 work units)
+Optimal objective  2.719620457e+07

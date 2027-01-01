@@ -1,0 +1,1 @@
+{'cycles': 5764, 'cycles_with_flips': 2540, 'weighted_rhs': 2952504340505659, 'upper_bound_correction': 832949, 'denominator': 100000000, 'integer_global_bound': 29525044}

@@ -1,0 +1,3 @@
+PASS: exact integer check. Original R1L1, period 60, no restrictions. Rows {0: 297, 1: 2796}
+numerator before correction 207747483014735669 box correction -803988 denominator 10000000000
+integer global lower bound 20774749

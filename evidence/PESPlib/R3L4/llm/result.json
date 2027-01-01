@@ -1,0 +1,20 @@
+{
+  "instance": "R3L4",
+  "period": 60,
+  "verified_objective": 31464812,
+  "global_lower_bound": 20466109,
+  "relative_gap": 0.34955566,
+  "bound_method": "integer_cycle_certificate",
+  "gurobi_reported_global_lower_bound": null,
+  "first_verified_minutes": 6.945607,
+  "wall_minutes": 148.490217,
+  "original_instance_sha256": "f9b35d5a8795202e431a8cfd25c7ed7d8e59647b3e148826d30a8e045a65232a",
+  "lp_sha256_uncompressed": "8b58330bcb9eac62c800dbc354371a0240fcafbad4a2a91bc84f57a2f3497d52",
+  "solution_sha256": "dbd22e5cf57eabe947118cf7f34c350b3a772ed9e909af2993790e8395e53d42",
+  "model": "../model.lp.gz",
+  "certificate": "bounds/five5.cert.gz",
+  "checker": "scripts/certcheck.py",
+  "certificate_check_output": "bounds/five5.check.log",
+  "selected_solver_log": "solver/five5.log",
+  "official_verifier_excerpt": "verify.log"
+}

@@ -1,0 +1,42 @@
+
+Gurobi 14.0.0 (linux64, Python) logging started Wed Dec 30 20:22:17 2026
+
+Set parameter LogFile to value "solver/fc09.log"
+Set parameter Threads to value 1
+Set parameter Threads to value 1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 100
+Set parameter Method to value 0
+Set parameter PreDual to value 0
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4210R CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 40 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  100
+Method  0
+PreDual  0
+Threads  1
+
+Optimize a model with 6542 rows, 10618 columns and 122286 nonzeros (Max)
+Model fingerprint: 0x8f5ee7e6
+Model has 10618 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e+00, 6e+01]
+  Objective range  [1e+00, 9e+02]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [2e+00, 9e+04]
+
+Presolve time: 0.07s
+Presolved: 6116 rows, 10192 columns, 121858 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0   -0.0000000e+00   0.000000e+00   5.403616e+05      0s
+   11061    2.6310684e+07   0.000000e+00   6.523289e+06      5s
+   15091    2.7183578e+07   0.000000e+00   4.396619e+07     10s
+   18261    2.7349940e+07   0.000000e+00   1.421551e+05     15s
+   18796    2.7351208e+07   0.000000e+00   0.000000e+00     16s
+
+Solved in 18796 iterations and 16.25 seconds (8.15 work units)
+Optimal objective  2.735120771e+07

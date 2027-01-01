@@ -1,0 +1,2 @@
+PASS: signed circulation, endpoint flips, period residues, multipliers and width corrections verified with Python integers
+cycles 6522 numerator 2791850348074866 denominator 100000000 integer lower bound 27918504

@@ -148,7 +148,8 @@ def check_assisted_run(r, where, rep):
 
 
 def check_result(r, where, base, rep, today):
-    if r["library"] == "TimPassLib":
+    library = r["library"]
+    if library == "TimPassLib" or (library == "PESPlib" and ASSISTED_FIELDS.intersection(r)):
         check_assisted_run(r, where, rep)
     state = r.get("llm4rail")
     bound, gap = r.get("gurobi_lower_bound"), r.get("verified_gap")
@@ -338,7 +339,7 @@ def validate(root=ROOT, evidence_root=None, today=None):
             rep.error(where, "duplicate library + instance")
         seen.add(key)
         unknown = set(r) - set(BASE_FIELDS) - set(RESULT_FIELDS)
-        if r.get("library") == "TimPassLib":
+        if r.get("library") in {"TimPassLib", "PESPlib"}:
             unknown -= ASSISTED_FIELDS
         if unknown:
             rep.error(where, f"unknown fields: {', '.join(sorted(unknown))}")

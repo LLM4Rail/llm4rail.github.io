@@ -1,0 +1,9 @@
+{
+  "rows": 6173,
+  "scale": 100000000,
+  "rhs": 2936743606091210,
+  "upper_bound_correction": 34553214158968,
+  "integer_lower_bound": 29021904,
+  "scope": "all feasible integer R4L2 schedules, period 60",
+  "passed": true
+}

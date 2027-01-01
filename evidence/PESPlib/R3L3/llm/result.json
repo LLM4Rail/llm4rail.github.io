@@ -1,0 +1,20 @@
+{
+  "instance": "R3L3",
+  "period": 60,
+  "verified_objective": 37626912,
+  "global_lower_bound": 25674070,
+  "relative_gap": 0.31766737,
+  "bound_method": "integer_cycle_certificate",
+  "gurobi_reported_global_lower_bound": 6480208.147903,
+  "first_verified_minutes": 4.709782,
+  "wall_minutes": 149.05819,
+  "original_instance_sha256": "fc12a5af225d7d0c0cdc1c0ed5fa59f1dcab7daf6bc1af3383216492b2327e7a",
+  "lp_sha256_uncompressed": "364b53eebd32248c458c19e0a66c1fa43b6307fcfae9926e3ec7d209b9695775",
+  "solution_sha256": "eae36ec4c3f04e67f80c27fe4b3060d42105aa9d851167e9131a09f028c72669",
+  "model": "../model.lp.gz",
+  "certificate": "bounds/flippool.cert.gz",
+  "checker": "scripts/certificate.py",
+  "certificate_check_output": "bounds/flippool.check",
+  "selected_solver_log": "solver/flippool.log",
+  "official_verifier_excerpt": "verify.log"
+}

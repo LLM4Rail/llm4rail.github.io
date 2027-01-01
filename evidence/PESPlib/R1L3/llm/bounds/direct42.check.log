@@ -1,0 +1,10 @@
+{
+  "certificate": "bounds/direct42.cert",
+  "sha256": "1e9c775ec8d7590be0a8e8b617fd75dc2b58d6a478deb6a02fc25c03e3dcf63f",
+  "cycles": 3456,
+  "with_flips": 1345,
+  "weighted_rhs": 20445100261524,
+  "scale": 1000000,
+  "excess_penalty": 749730,
+  "integer_lower_bound": 20445100
+}
